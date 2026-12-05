@@ -37,7 +37,8 @@ jobs:
           SDL_AUDIODRIVER: dummy
         run: |
           cd /tmp/sdk/renpy-8.1.3-sdk
-          python3 renpy.py /tmp/project compile
+          chmod +x renpy.sh
+          ./renpy.sh /tmp/project compile
           echo "=== compiled output ==="
           ls -la /tmp/project/game/
 
