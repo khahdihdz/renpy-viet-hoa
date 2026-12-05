@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ren'Py Việt Hóa AI + Menu Cheat</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<style>
+:root{
+  --bg:#0e1116; --panel:#161b22; --panel2:#1c2230; --border:#2a3240;
+  --text:#e6edf3; --muted:#9aa7b4; --accent:#00d1a0; --accent2:#4da3ff;
+  --warn:#ffb454; --danger:#ff6b6b;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.5}
+header{padding:20px 24px;border-bottom:1px solid var(--border);background:linear-gradient(180deg,#10151d,#0e1116)}
+header h1{margin:0;font-size:22px;color:#fff}
+header h1 span{color:var(--accent)}
+header p{margin:4px 0 0;color:var(--muted);font-size:13px}
+main{max-width:1080px;margin:0 auto;padding:20px}
+.card{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:18px;margin-bottom:18px}
+.card h2{margin:0 0 12px;font-size:16px;color:#fff}
+.card h2 .step{display:inline-block;background:var(--accent);color:#04121c;border-radius:6px;padding:0 8px;font-size:13px;margin-right:8px;font-weight:700}
+.muted{color:var(--muted);font-size:13px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.grow{flex:1}
+input,select,textarea,button{font-family:inherit;font-size:14px}
+input[type=text],input[type=password],input[type=number],select,textarea{
+  background:var(--panel2);border:1px solid var(--border);color:var(--text);
+  border-radius:8px;padding:8px 10px;width:100%;
+}
+textarea{resize:vertical}
+button{background:var(--accent);color:#04121c;border:0;border-radius:8px;padding:9px 16px;font-weight:600;cursor:pointer}
+button:hover{filter:brightness(1.08)}
+button.secondary{background:var(--panel2);color:var(--text);border:1px solid var(--border)}
+button.warn{background:var(--warn);color:#1a1206}
+button.danger{background:var(--danger);color:#fff}
+button:disabled{opacity:.5;cursor:not-allowed}
+.dropzone{border:2px dashed var(--border);border-radius:12px;padding:26px;text-align:center;color:var(--muted);cursor:pointer;transition:.2s}
+.dropzone:hover,.dropzone.drag{border-color:var(--accent);color:var(--text);background:var(--panel2)}
+.badge{display:inline-block;background:var(--panel2);border:1px solid var(--border);border-radius:20px;padding:2px 10px;font-size:12px;color:var(--muted);margin:2px}
+.badge b{color:var(--text)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.chip{background:var(--panel2);border:1px solid var(--border);border-radius:8px;padding:8px 10px;font-size:13px}
+.chip code{color:var(--accent);font-family:monospace}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--border);vertical-align:top}
+th{color:var(--muted);font-weight:600;position:sticky;top:0;background:var(--panel)}
+td textarea,td input{width:100%;min-width:220px;font-size:13px;padding:6px 8px}
+.orig{color:var(--muted);white-space:pre-wrap;word-break:break-word}
+.progress{height:8px;background:var(--panel2);border-radius:6px;overflow:hidden}
+.progress>div{height:100%;background:var(--accent);transition:width .2s}
+.log{background:#0a0d12;border:1px solid var(--border);border-radius:8px;padding:10px;font-family:monospace;font-size:12px;max-height:180px;overflow:auto;white-space:pre-wrap;color:#9fe8c8}
+.pager{display:flex;gap:6px;align-items:center;justify-content:flex-end;margin-top:8px}
+a{color:var(--accent2)}
+.hidden{display:none}
+@media(max-width:640px){.row{flex-direction:column}.row>*{width:100%}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Ren'Py <span>Việt Hóa AI</span> + Menu Cheat</h1>
+  <p>Trích xuất chuỗi → dịch AI → nhận diện tài nguyên → sinh file dịch &amp; menu cheat → đóng gói APK. Chạy hoàn toàn trên trình duyệt, dữ liệu không gửi đi đâu ngoài API bạn chọn.</p>
+</header>
+
+<main>
+  <!-- STEP 1 -->
+  <div class="card">
+    <h2><span class="step">1</span>Nạp dữ liệu game</h2>
+    <div class="dropzone" id="drop">📁 Kéo thả hoặc bấm để chọn file<br>
+      <span class="muted">Hỗ trợ: <b>.rpy</b> (đã decompile) · <b>.rpyc</b> (thô) · <b>.apk</b> (tự mở bằng JSZip)</span>
+    </div>
+    <input type="file" id="fileInput" multiple class="hidden">
+    <div id="fileList" class="muted" style="margin-top:8px"></div>
+  </div>
+
+  <!-- STEP 2 -->
+  <div class="card">
+    <h2><span class="step">2</span>Tài nguyên phát hiện được (cho menu cheat)</h2>
+    <div id="resSummary" class="muted">Chưa nạp game.</div>
+    <div id="resDetail" style="margin-top:8px"></div>
+  </div>
+
+  <!-- STEP 3 -->
+  <div class="card">
+    <h2><span class="step">3</span>Dịch bằng AI</h2>
+    <div class="grid">
+      <div><label class="muted">Base URL (OpenAI-compatible)</label>
+        <input type="text" id="baseUrl" value="https://api.openai.com/v1"></div>
+      <div><label class="muted">API Key</label>
+        <input type="password" id="apiKey" placeholder="sk-... (chỉ giữ trong bộ nhớ)"></div>
+      <div><label class="muted">Model</label>
+        <input type="text" id="model" value="gpt-4o-mini"></div>
+    </div>
+    <div class="row" style="margin-top:10px">
+      <button id="btnTranslate">🤖 Dịch toàn bộ chuỗi còn thiếu</button>
+      <button id="btnTranslateStop" class="secondary" disabled>Dừng</button>
+      <span id="transProgress" class="muted"></span>
+    </div>
+    <div class="progress" style="margin-top:10px"><div id="progressBar" style="width:0%"></div></div>
+    <div id="log" class="log hidden"></div>
+  </div>
+
+  <!-- STEP 4 -->
+  <div class="card">
+    <h2><span class="step">4</span>Soát &amp; sửa bản dịch</h2>
+    <div class="row">
+      <select id="filterType" style="width:auto">
+        <option value="all">Tất cả</option>
+        <option value="untranslated">Chưa dịch</option>
+        <option value="translated">Đã dịch</option>
+        <option value="dialogue">Thoại</option>
+        <option value="menu">Menu</option>
+        <option value="ui">UI</option>
+      </select>
+      <input type="text" id="searchBox" placeholder="Tìm kiếm..." style="width:240px">
+      <span id="countInfo" class="muted"></span>
+    </div>
+    <div style="max-height:520px;overflow:auto;margin-top:10px">
+      <table id="tbl">
+        <thead><tr><th style="width:45%">Gốc</th><th>Tiếng Việt</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <div class="pager">
+      <button class="secondary" id="prevPage">‹ Trước</button>
+      <span id="pageInfo" class="muted"></span>
+      <button class="secondary" id="nextPage">Sau ›</button>
+    </div>
+  </div>
+
+  <!-- STEP 5 -->
+  <div class="card">
+    <h2><span class="step">5</span>Xuất kết quả</h2>
+    <div class="row">
+      <button id="btnGenFiles">⬇ Sinh &amp; tải 3 file (.rpy)</button>
+      <button id="btnGenCheat">⬇ Chỉ tải menu cheat</button>
+      <span class="muted">Gồm: <code>tl/vietnamese/strings.rpy</code>, <code>x-vietnamese.rpy</code>, <code>mod_menu.rpy</code></span>
+    </div>
+    <div class="row" style="margin-top:12px">
+      <button id="btnInjectApk" class="warn">📦 Nhúng vào APK &amp; tải APK chưa ký</button>
+      <span class="muted">Cần ký lại bằng <code>apksigner</code> sau đó mới cài được.</span>
+    </div>
+    <div id="apkNote" class="muted" style="margin-top:8px"></div>
+  </div>
+</main>
+
+<script>
+"use strict";
+/* ============================ STATE ============================ */
+let rpyFiles = [];            // {name, text}
+let apkFile = null;
+let speakers = new Set(['extend','centered','narrator','nvl']);
+let strings = {dialogue:[], menu:[], ui:[]};   // deduped arrays
+let resources = {currency:[], stats:[], paths:[], flags:[]};
+let translations = {};        // original -> vi
+let activeApkZip = null;
+
+/* ============================ UTILS ============================ */
+const $ = id => document.getElementById(id);
+function esc(s){return s.replace(/\\/g,'\\\\').replace(/"/g,'\\"').replace(/\n/g,'\\n').replace(/\r/g,'')}
+function unesc(s){return s.replace(/\\n/g,'\n').replace(/\\t/g,'\t').replace(/\\"/g,'"')}
+function dedup(arr){return [...new Set(arr)]}
+function downloadText(name, content){
+  const blob = new Blob([content], {type:'text/plain;charset=utf-8'});
+  const a = document.createElement('a'); a.href = URL.createObjectURL(blob);
+  a.download = name; a.click(); setTimeout(()=>URL.revokeObjectURL(a.href), 2000);
+}
+function log(msg){ const l=$('log'); l.classList.remove('hidden'); l.textContent += msg+'\n'; l.scrollTop=l.scrollHeight; }
+
+/* ============================ STEP 1: FILES ============================ */
+const dz=$('drop'), fi=$('fileInput');
+dz.onclick=()=>fi.click();
+dz.ondragover=e=>{e.preventDefault();dz.classList.add('drag')};
+dz.ondragleave=()=>dz.classList.remove('drag');
+dz.ondrop=e=>{e.preventDefault();dz.classList.remove('drag');handleFiles(e.dataTransfer.files)};
+fi.onchange=e=>handleFiles(e.target.files);
+
+async function handleFiles(fileList){
+  rpyFiles=[]; apkFile=null; speakers=new Set(['extend','centered','narrator','nvl']);
+  const arr=[...fileList];
+  for(const f of arr){
+    if(f.name.toLowerCase().endsWith('.apk')){ apkFile=f; continue; }
+    const text = await f.text();
+    rpyFiles.push({name:f.name, text});
+  }
+  if(apkFile){ await loadApk(apkFile); }
+  extractAll();
+  renderFileList();
+}
+
+async function loadApk(f){
+  log('Đang mở APK bằng JSZip...');
+  if(typeof JSZip==='undefined'){ log('Lỗi: JSZip không tải được (cần mạng để tải từ CDN).'); return; }
+  try{
+    activeApkZip = await JSZip.loadAsync(f);
+    const rpyEntries = Object.keys(activeApkZip.files).filter(n=>/^assets\/x-game\/.*\.rpy$/i.test(n));
+    const rpycEntries = Object.keys(activeApkZip.files).filter(n=>/^assets\/x-game\/.*\.rpyc$/i.test(n));
+    log(`Tìm thấy ${rpyEntries.length} file .rpy và ${rpycEntries.length} file .rpyc trong APK.`);
+    for(const n of rpyEntries){
+      const t = await activeApkZip.file(n).async('string');
+      rpyFiles.push({name:n.split('/').pop(), text:t});
+    }
+    if(rpyEntries.length===0 && rpycEntries.length>0){
+      log('APK chỉ chứa .rpyc (đã biên dịch). Cần decompile bằng unrpyc trước để có .rpy. Có thể dùng chế độ trích thô bên dưới.');
+    }
+    $('apkNote').textContent = `APK đã nạp: ${f.name}. Bước 5 sẽ nhúng file dịch/cheat vào assets/x-game/ và tải APK chưa ký.`;
+  }catch(e){ log('Lỗi mở APK: '+e.message); }
+}
+
+function renderFileList(){
+  $('fileList').innerHTML = rpyFiles.length ? `Đã nạp ${rpyFiles.length} file .rpy: `+rpyFiles.map(f=>`<span class="badge">${f.name}</span>`).join(' ') : '';
+}
+
+/* ============================ STEP 2: PARSE ============================ */
+const charRe=/^\s*(?:define\s+)?([A-Za-z_]\w*)\s*=\s*(?:Character|DynamicCharacter)\s*\(/;
+const defineNum=/^\s*(?:define|default)\s+([A-Za-z_]\w*)\s*=\s*(-?\d+(?:\.\d+)?)/;
+const defineBool=/^\s*(?:define|default)\s+([A-Za-z_]\w*)\s*=\s*(True|False)/;
+
+function extractAll(){
+  strings={dialogue:[],menu:[],ui:[]};
+  resources={currency:[],stats:[],paths:[],flags:[]};
+  // pass 1: speakers + resources
+  for(const f of rpyFiles){
+    const lines=f.text.split(/\r?\n/);
+    for(const line of lines){
+      const m=charRe.exec(line); if(m) speakers.add(m.group(1));
+    }
+  }
+  // pass 2: strings + resources
+  for(const f of rpyFiles){
+    const lines=f.text.split(/\r?\n/);
+    let i=0;
+    while(i<lines.length){
+      const s=lines[i].trim();
+      if(s.startsWith('#')||s===''){i++;continue;}
+      // multi-line _p(""" ... """)
+      let m=/_(?:_|p)?\s*\(\s*"""/.exec(s);
+      if(m && s.indexOf('"""', m.index+3)===-1){
+        let kind=m[0];
+        let buf=s.slice(s.indexOf('"""')+3); i++;
+        while(i<lines.length && buf.indexOf('"""')===-1){buf+='\n'+lines[i];i++;}
+        const end=buf.indexOf('"""'); const raw=buf.slice(0,end<0?buf.length:end);
+        strings.ui.push(kind.includes('_p')?reformatP(raw):raw); i++; continue;
+      }
+      m=/_p\s*\(\s*"""(.*?)"""/.exec(s) || /_(?:_)?\s*\(\s*"""(.*?)"""/.exec(s);
+      if(m){ strings.ui.push(reformatP(m[1])); i++; continue; }
+      // say with speaker
+      m=/^([A-Za-z_]\w*)\s+"(.*?)"\s*(?:\(.*\))?\s*$/.exec(s);
+      if(m && speakers.has(m[1])){ strings.dialogue.push(unesc(m[2])); i++; continue; }
+      // narrator
+      if(s.startsWith('"') && !/^".*?"\s*:\s*$/.test(s)){
+        m=/^"(.*?)"\s*(?:\(.*\))?\s*$/.exec(s);
+        if(m){ strings.dialogue.push(unesc(m[1])); i++; continue; }
+      }
+      // menu
+      m=/^"(.*?)"\s*:\s*$/.exec(s);
+      if(m){ strings.menu.push(unesc(m[1])); i++; continue; }
+      // _("...")
+      const uRe=/_{1,2}\s*\(\s*"((?:[^"\\]|\\.)*)"\s*\)/g; let um;
+      while((um=uRe.exec(s))) strings.ui.push(unesc(um[1]));
+      // resources
+      let nm=defineNum.exec(s);
+      if(nm){ classifyResource(nm[1], parseFloat(nm[2])); }
+      else if((nm=defineBool.exec(s))){ classifyResource(nm[1], nm[2]==='True'); }
+      i++;
+    }
+  }
+  strings.dialogue=dedup(strings.dialogue);
+  strings.menu=dedup(strings.menu);
+  strings.ui=dedup(strings.ui);
+  renderRes();
+  renderTable();
+}
+
+function reformatP(s){
+  let lines=s.split('\n').map(l=>l.trim());
+  while(lines.length&&lines[lines.length-1]==='')lines.pop();
+  const out=[];
+  for(const l of lines){ if(l===''){if(out.length&&out[out.length-1]!=='')out.push('')} else out.push(l);}
+  while(out.length&&out[0]==='')out.shift();
+  return out.join('\n');
+}
+
+function classifyResource(name, value){
+  const n=name.toLowerCase();
+  const isNum = typeof value==='number';
+  if(/money|cash|gold|coin|credit|wallet|funds|currency/.test(n)) resources.currency.push({name,value,display:prettyName(name)});
+  else if(/_love$|_aff$|_affection|_point|_points|_rep$|_relation|_trust|_respect|_lust|_corrupt/.test(n)) resources.stats.push({name,value,display:prettyName(name)});
+  else if(/_path$|_route$/.test(n)) resources.paths.push({name,value,display:prettyName(name)});
+  else if(isNum) resources.stats.push({name,value,display:prettyName(name)});
+  else resources.flags.push({name,value,display:prettyName(name)});
+}
+function prettyName(name){
+  return name.replace(/_+/g,' ').replace(/(^| )\w/g,c=>c.toUpperCase()).trim();
+}
+function renderRes(){
+  const c=resources.currency.length, s=resources.stats.length, p=resources.paths.length, f=resources.flags.length;
+  $('resSummary').innerHTML = `Tổng chuỗi: <b>${strings.dialogue.length}</b> thoại · <b>${strings.menu.length}</b> menu · <b>${strings.ui.length}</b> UI. Tài nguyên: `+
+    `<span class="badge">💰 tiền tệ <b>${c}</b></span> <span class="badge">📊 chỉ số <b>${s}</b></span> `+
+    `<span class="badge">🧭 route <b>${p}</b></span> <span class="badge">🚩 cờ <b>${f}</b></span>`;
+  const detail=$('resDetail');
+  detail.innerHTML='';
+  const sec=(title,arr)=>{ if(!arr.length)return ''; return `<div style="margin-top:8px"><b class="muted">${title}</b><div class="grid">`+arr.slice(0,60).map(r=>`<div class="chip"><code>${r.name}</code> = ${r.value}</div>`).join('')+`</div></div>`; };
+  detail.innerHTML = sec('💰 Tiền tệ', resources.currency)+sec('📊 Chỉ số', resources.stats)+sec('🧭 Route', resources.paths)+sec('🚩 Cờ', resources.flags);
+}
+
+/* ============================ STEP 3: AI TRANSLATE ============================ */
+let stopFlag=false;
+$('btnTranslateStop').onclick=()=>{stopFlag=true;};
+
+async function translateWithAI(){
+  const baseUrl=$('baseUrl').value.trim().replace(/\/$/,'');
+  const key=$('apiKey').value.trim();
+  const model=$('model').value.trim();
+  if(!baseUrl||!key||!model){ log('Cần điền Base URL, API Key và Model.'); return; }
+  const all=allStrings();
+  const todo=all.filter(s=>!translations[s]);
+  if(!todo.length){ log('Tất cả chuỗi đã dịch xong.'); return; }
+  log(`Bắt đầu dịch ${todo.length} chuỗi (batch 15)...`);
+  $('btnTranslate').disabled=true; $('btnTranslateStop').disabled=false; stopFlag=false;
+  const BATCH=15;
+  let done=0;
+  for(let i=0;i<todo.length;i+=BATCH){
+    if(stopFlag){ log('Đã dừng theo yêu cầu.'); break; }
+    const batch=todo.slice(i,i+BATCH);
+    try{
+      const out=await callAI(baseUrl,key,model,batch);
+      if(Array.isArray(out) && out.length===batch.length){
+        batch.forEach((orig,j)=>{ if(typeof out[j]==='string' && out[j].trim()) translations[orig]=out[j]; });
+        done+=batch.length;
+      } else {
+        // fallback: từng chuỗi
+        for(const orig of batch){
+          const single=await callAI(baseUrl,key,model,[orig]);
+          if(Array.isArray(single)&&single.length===1&&typeof single[0]==='string') translations[orig]=single[0];
+        }
+        done+=batch.length;
+      }
+    }catch(e){
+      log(`Lỗi batch ${i}: ${e.message}`);
+    }
+    const pct=Math.round(done/todo.length*100);
+    $('progressBar').style.width=pct+'%';
+    $('transProgress').textContent=`${done}/${todo.length}`;
+    renderTable(); // cập nhật bảng định kỳ
+    await sleep(50);
+  }
+  $('btnTranslate').disabled=false; $('btnTranslateStop').disabled=true;
+  log('Hoàn tất. Đã dịch '+(all.filter(s=>translations[s]).length)+'/'+all.length+' chuỗi.');
+  renderTable();
+}
+
+async function callAI(baseUrl,key,model,arr){
+  const body={
+    model,
+    temperature:0.2,
+    messages:[
+      {role:'system', content:'You are a professional Vietnamese game translator. Translate the given Ren\'Py visual novel strings to natural, concise Vietnamese. Preserve EXACTLY: interpolation tags like [name], [var]; text tags like {i},{b},{/i},{a=url},{color=...},{#tag},{w},{p}; and newlines \\n. Do NOT translate proper names. Return a JSON object: {"translations":["...","..."]} with the SAME number of items, SAME order.'},
+      {role:'user', content: JSON.stringify(arr)}
+    ]
+  };
+  // thử json mode cho OpenAI-like
+  let resp;
+  try{
+    resp = await fetch(baseUrl+'/chat/completions', {
+      method:'POST', headers:{'Content-Type':'application/json','Authorization':'Bearer '+key},
+      body: JSON.stringify({...body, response_format:{type:'json_object'}})
+    });
+  }catch(e){
+    // retry without response_format (Gemini-like / custom)
+    resp = await fetch(baseUrl+'/chat/completions', {
+      method:'POST', headers:{'Content-Type':'application/json','Authorization':'Bearer '+key},
+      body: JSON.stringify(body)
+    });
+  }
+  if(!resp.ok){ const t=await resp.text(); throw new Error(resp.status+' '+t.slice(0,200)); }
+  const data=await resp.json();
+  let content=data.choices?.[0]?.message?.content || '';
+  content=content.replace(/```json/gi,'').replace(/```/g,'').trim();
+  const obj=JSON.parse(content);
+  return obj.translations || obj;
+}
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+
+/* ============================ STEP 4: TABLE ============================ */
+let page=0; const PAGE=100;
+function allStrings(){ return [...strings.ui, ...strings.menu, ...strings.dialogue]; }
+function renderTable(){
+  const filter=$('filterType').value, q=$('searchBox').value.toLowerCase();
+  let list=allStrings().map((orig,i)=>({orig,type: i<strings.ui.length?'ui':(i<strings.ui.length+strings.menu.length?'menu':'dialogue')}));
+  if(filter==='untranslated') list=list.filter(x=>!translations[x.orig]);
+  else if(filter==='translated') list=list.filter(x=>translations[x.orig]);
+  else if(filter!=='all') list=list.filter(x=>x.type===filter);
+  if(q) list=list.filter(x=>x.orig.toLowerCase().includes(q));
+  const total=list.length, pages=Math.max(1,Math.ceil(total/PAGE));
+  if(page>=pages)page=pages-1;
+  const slice=list.slice(page*PAGE,(page+1)*PAGE);
+  const tb=$('tbl').querySelector('tbody');
+  tb.innerHTML = slice.map(x=>`<tr><td class="orig">${escapeHtml(x.orig)} <span class="muted">[${x.type}]</span></td><td><textarea data-orig="${escapeAttr(x.orig)}" rows="1">${escapeHtml(translations[x.orig]||'')}</textarea></td></tr>`).join('');
+  tb.querySelectorAll('textarea').forEach(t=>t.oninput=()=>{ translations[t.dataset.orig]=t.value; });
+  $('countInfo').textContent=`${list.length} chuỗi · đã dịch ${Object.values(translations).filter(v=>v).length}`;
+  $('pageInfo').textContent=`Trang ${page+1}/${pages}`;
+}
+$('filterType').onchange=()=>{page=0;renderTable()};
+$('searchBox').oninput=()=>{page=0;renderTable()};
+$('prevPage').onclick=()=>{if(page>0){page--;renderTable()}};
+$('nextPage').onclick=()=>{page++;renderTable()};
+function escapeHtml(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+function escapeAttr(s){return s.replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;')}
+
+/* ============================ STEP 5: GENERATE ============================ */
+function genStringsRpy(){
+  const LANG='vietnamese';
+  const pairs=allStrings().filter(s=>translations[s] && translations[s]!==s);
+  let out=`# Bản dịch tiếng Việt (sinh tự động)\ntranslate ${LANG} strings:\n\n`;
+  for(const s of pairs){ out+=`    old "${esc(s)}"\n    new "${esc(translations[s])}"\n\n`; }
+  return out;
+}
+function genActivationRpy(){
+  return `# Kích hoạt tiếng Việt (ghi đè config.language gốc)\ndefine config.language = "vietnamese"\n`;
+}
+function genModMenuRpy(){
+  const L=[];
+  const push=(name,label)=>{ /* tránh trùng */ };
+  // danh sách thống kê số (stats + currency)
+  const stats=[...resources.stats];
+  const curr=[...resources.currency];
+  let body='';
+  // header
+  body += `# ============================================================\n`;
+  body += `#  mod_menu.rpy — Menu Cheat (tự sinh)\n`;
+  body += `# ============================================================\n\n`;
+  body += `init -100 python:\n`;
+  body += `    MOD_STATS = [\n`;
+  for(const r of stats) body += `        (${JSON.stringify(r.name)}, ${JSON.stringify(r.display)}),\n`;
+  body += `    ]\n`;
+  body += `    MOD_CURRENCY = [\n`;
+  for(const r of curr) body += `        (${JSON.stringify(r.name)}, ${JSON.stringify(r.display)}),\n`;
+  body += `    ]\n`;
+  body += `    MOD_PATHS = [\n`;
+  for(const r of resources.paths) body += `        (${JSON.stringify(r.name)}, ${JSON.stringify(r.display)}),\n`;
+  body += `    ]\n`;
+  body += `    MOD_FLAGS = [\n`;
+  for(const r of resources.flags) body += `        (${JSON.stringify(r.name)}, ${JSON.stringify(r.display)}),\n`;
+  body += `    ]\n\n`;
+  body += `    def mod_get(name, d=0):\n        v = getattr(store, name, d)\n        if isinstance(v, bool): return "BẬT" if v else "TẮT"\n        return v\n\n`;
+  body += `    def mod_set(name, value):\n        setattr(store, name, value)\n        renpy.restart_interaction()\n\n`;
+  body += `    def mod_add(name, delta, cap=100):\n        v = getattr(store, name, 0)\n        if not isinstance(v, (int, float)): v = 0\n        mod_set(name, min(v + delta, cap))\n\n`;
+  body += `    def mod_max_stats():\n        for n, _ in MOD_STATS: setattr(store, n, 100)\n        for n, _ in MOD_CURRENCY: setattr(store, n, 1000000)\n        for n, _ in MOD_PATHS: setattr(store, n, True)\n        renpy.restart_interaction()\n\n`;
+  body += `    config.overlay_screens.append("mod_button")\n\n`;
+  body += `screen mod_button():\n    zorder 1000\n    drag:\n        drag_name "mod_button_drag"\n        drag_handle (0, 0, 96, 44)\n        xpos 0.96\n        ypos 0.02\n        xanchor 1.0\n        textbutton "⚙ MOD":\n            action ToggleScreen("mod_menu")\n            text_color "#ffffff"\n            background "#000000cc"\n            xysize (96, 44)\n\n`;
+  body += `screen mod_menu():\n    zorder 2000\n    modal True\n    frame:\n        align (0.5, 0.5)\n        xsize 620\n        ysize 560\n        background "#000000ee"\n        has vbox\n        spacing 6\n        hbox:\n            label "MOD MENU" xalign 0.0 text_color "#00ffaa"\n            null width 220\n            textbutton "ĐÓNG" action Hide("mod_menu") xalign 1.0\n        hbox:\n            textbutton "MAX TẤT CẢ" action Function(mod_max_stats)\n        viewport:\n            scrollbars "vertical"\n            mousewheel True\n            xsize 600\n            ysize 430\n            has vbox\n            spacing 4\n`;
+  if(curr.length){ body += `            label "Tiền tệ" text_color "#ffcc66"\n`; for(const r of curr){ body += `            hbox:\n                text ${JSON.stringify(r.display)} min_width 120\n                text str(mod_get(${JSON.stringify(r.name)})) min_width 80\n                textbutton "+100" action Function(mod_add, ${JSON.stringify(r.name)}, 100)\n                textbutton "+1000" action Function(mod_add, ${JSON.stringify(r.name)}, 1000)\n                textbutton "MAX" action Function(mod_set, ${JSON.stringify(r.name)}, 1000000)\n                textbutton "0" action Function(mod_set, ${JSON.stringify(r.name)}, 0)\n`; } }
+  if(stats.length){ body += `            label "Chỉ số" text_color "#ffcc66"\n`; for(const r of stats){ body += `            hbox:\n                text ${JSON.stringify(r.display)} min_width 120\n                text str(mod_get(${JSON.stringify(r.name)})) min_width 80\n                textbutton "+1" action Function(mod_add, ${JSON.stringify(r.name)}, 1)\n                textbutton "+5" action Function(mod_add, ${JSON.stringify(r.name)}, 5)\n                textbutton "MAX" action Function(mod_set, ${JSON.stringify(r.name)}, 100)\n                textbutton "0" action Function(mod_set, ${JSON.stringify(r.name)}, 0)\n`; } }
+  if(resources.paths.length){ body += `            label "Mở khóa route" text_color "#ffcc66"\n`; for(const r of resources.paths){ body += `            hbox:\n                text ${JSON.stringify(r.display)} min_width 120\n                text str(mod_get(${JSON.stringify(r.name)})) min_width 80\n                textbutton "BẬT" action Function(mod_set, ${JSON.stringify(r.name)}, True)\n                textbutton "TẮT" action Function(mod_set, ${JSON.stringify(r.name)}, False)\n`; } }
+  if(resources.flags.length){ body += `            label "Cờ" text_color "#ffcc66"\n`; for(const r of resources.flags){ body += `            hbox:\n                text ${JSON.stringify(r.display)} min_width 120\n                text str(mod_get(${JSON.stringify(r.name)})) min_width 80\n                textbutton "BẬT" action Function(mod_set, ${JSON.stringify(r.name)}, True)\n                textbutton "TẮT" action Function(mod_set, ${JSON.stringify(r.name)}, False)\n`; } }
+  return body;
+}
+
+$('btnGenFiles').onclick=()=>{
+  if(!allStrings().length){log('Chưa có dữ liệu. Nạp file .rpy trước.');return;}
+  downloadText('strings.rpy', genStringsRpy());
+  setTimeout(()=>downloadText('x-vietnamese.rpy', genActivationRpy()), 300);
+  setTimeout(()=>downloadText('mod_menu.rpy', genModMenuRpy()), 600);
+  log('Đã sinh 3 file: strings.rpy, x-vietnamese.rpy, mod_menu.rpy');
+};
+$('btnGenCheat').onclick=()=>{ if(!allStrings().length){log('Chưa có dữ liệu.');return;} downloadText('mod_menu.rpy', genModMenuRpy()); };
+
+$('btnInjectApk').onclick=async()=>{
+  if(typeof JSZip==='undefined'){ log('JSZip chưa tải (cần mạng CDN).'); return; }
+  if(!activeApkZip){ log('Chưa nạp APK. Kéo APK vào bước 1.'); return; }
+  log('Đang nhúng file vào APK...');
+  const z=activeApkZip;
+  // xóa chữ ký cũ
+  Object.keys(z.files).forEach(n=>{ if(/^META-INF\/.*\.(SF|RSA|DSA|EC|MF)$/i.test(n)) z.remove(n); });
+  z.file('assets/x-game/tl/vietnamese/strings.rpy', genStringsRpy());
+  z.file('assets/x-game/x-vietnamese.rpy', genActivationRpy());
+  z.file('assets/x-game/mod_menu.rpy', genModMenuRpy());
+  const blob=await z.generateAsync({type:'blob', compression:'DEFLATE'}, m=>{ $('progressBar').style.width=Math.round(m.percent)+'%'; });
+  const a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download='renpy_vn_unsigned.apk'; a.click();
+  log('Đã tải APK chưa ký. Ký lại bằng: apksigner sign --ks <keystore> ... renpy_vn_unsigned.apk');
+};
+
+/* ============================ INIT ============================ */
+$('btnTranslate').onclick=translateWithAI;
+renderTable();
+</script>
+</body>
+</html>
