@@ -1059,3 +1059,147 @@ translate vietnamese strings:
     old "There's no easy way to say this so I'll just get out with it."
     new "Không có cách nào dễ dàng để nói điều này nên anh sẽ nói thẳng."
 
+    old "WARNING: This game is inspired by mythological figures and stories from religions and cultures across the world."
+    new "CẢNH BÁO: Trò chơi này lấy cảm hứng từ các nhân vật thần thoại và câu chuyện từ các tôn giáo và nền văn hóa trên khắp thế giới."
+
+    old "Details and stories are modified to fit the game's story and lore."
+    new "Các chi tiết và câu chuyện đã được chỉnh sửa để phù hợp với cốt truyện và bối cảnh của trò chơi."
+
+    old "None of the changes, depictions or statements in the game are meant to offend, mock or blaspheme anyone or any religion."
+    new "Không có thay đổi, mô tả hay phát ngôn nào trong trò chơi nhằm xúc phạm, chế giễu hay báng bổ bất kỳ ai hoặc bất kỳ tôn giáo nào."
+
+    old "(Content from 0.1-0.2 is in the process of being completely rewritten and re-rendered to improve everything about them. The rework will be included in version 0.6.)"
+    new "(Nội dung từ 0.1-0.2 đang được viết lại và dựng lại hoàn toàn để cải thiện mọi thứ. Bản làm lại sẽ có trong phiên bản 0.6.)"
+
+    old "(If you do not like the start and don't want to stick with it, I understand, please wait for 0.6 in that case. The general story will be the same but changes and fixes in the new rework will be big.)"
+    new "(Nếu bạn không thích phần đầu và không muốn tiếp tục, tôi hiểu, hãy chờ bản 0.6 trong trường hợp đó. Cốt truyện chung sẽ giống nhau nhưng những thay đổi và sửa lỗi trong bản làm lại sẽ rất lớn.)"
+
+    old "Some characters change models in current content, their models at the start will be changed to those ones. (The game is in development and improving over time, things are bound to change at times, for the sake of improvemnt.)"
+    new "Một số nhân vật thay đổi mô hình trong nội dung hiện tại, mô hình của họ ở đầu game sẽ được đổi thành những mô hình đó. (Trò chơi đang phát triển và cải thiện theo thời gian, mọi thứ đôi khi sẽ thay đổi để tốt hơn.)"
+
+    old "All characters in this game are 18+."
+    new "Tất cả nhân vật trong trò chơi này đều từ 18 tuổi trở lên."
+
+    old "Everything in this game is fictional, any real life similarities are purely coincidental."
+    new "Mọi thứ trong trò chơi này đều là hư cấu, mọi sự trùng hợp ngoài đời thực hoàn toàn là ngẫu nhiên."
+
+    old "Before the game begins, are you 18 or older?"
+    new "Trước khi trò chơi bắt đầu, bạn có từ 18 tuổi trở lên không?"
+
+    old "[p]! Come on, I'm going shopping and I need you to hold the bags!"
+    new "[p]! Đi nào, em đi mua sắm và cần anh xách túi!"
+
+    old "Did you just call me fat! What's wrong with you?!"
+    new "Anh vừa gọi em béo à! Anh bị sao vậy?!"
+
+    old "*Voice quivering* You know I've been working out really hard to stay fit too..."
+    new "*Giọng run run* Anh biết em cũng đã tập luyện rất chăm chỉ để giữ dáng mà..."
+
+    old "Yay lets go!"
+    new "Yay đi thôi!"
+
+    old "Duh! You should know me better than that!"
+    new "Duh! Anh nên hiểu em hơn thế chứ!"
+
+    old "3 excruciating hours later..."
+    new "3 giờ đau khổ sau..."
+
+    old "Maybe I should buy myself a new bikini!"
+    new "Chắc em nên mua cho mình một bộ bikini mới!"
+
+    old "Fiiiiine, it's getting late anyways, we should probably head back for supper."
+    new "Được rồiiii, dù sao cũng muộn rồi, chắc mình nên về ăn tối."
+
+    old "Hanging out with me isn't that bad!"
+    new "Đi chơi với em đâu có tệ đến thế!"
+
+    old "Shut up!"
+    new "Im đi!"
+
+    old "Helloooo, earth to [p]?"
+    new "Aloooo, gọi trái đất, [p] ơi?"
+
+    old "What's up with you, you suddenly went quiet and made a weird face?"
+    new "Anh bị sao vậy, tự dưng im lặng và làm mặt kỳ quái?"
+
+    old "Were you off in [p]land for a second?"
+    new "Anh vừa lạc vào xứ [p]land à?"
+
+    old "Hahah alright then what do you want?"
+    new "Hahah được rồi vậy anh muốn gì?"
+
+    old "You rarely compliment me unless you need something."
+    new "Anh hiếm khi khen em trừ khi cần gì đó."
+
+    old "Awww, thanks bro! It means a lot!"
+    new "Awww, cảm ơn anh! Ý nghĩa lắm đó!"
+
+    old "Alright if you say so..."
+    new "Được rồi nếu anh nói vậy..."
+
+    old "I wanna make sure I'll look pretty for school!"
+    new "Em muốn chắc chắn mình xinh đẹp khi đến trường!"
+
+    old "We're gonna get a new start in Walton, I wanna make a good impression so I don't get bullied there."
+    new "Chúng ta sẽ có khởi đầu mới ở Walton, em muốn tạo ấn tượng tốt để không bị bắt nạt ở đó."
+
+    old "You remember how much people teased me for my heterochromia..."
+    new "Anh nhớ mọi người trêu em vì đôi mắt khác màu nhiều thế nào không..."
+
+    old "Than-"
+    new "Cảm ơ-"
+
+    old "Watch out he has a gun!"
+    new "Coi chừng hắn có súng!"
+
+    old "AHHHHHH!!! I'M FUCKING MANGLED!!!"
+    new "AHHHHHH!!! TÔI BỊ NÁT BÉT RỒI!!!"
+
+    old "*sobbing* How did I end up here, I could have sworn that idiot just shot me!"
+    new "*nức nở* Sao mình lại ra nông nỗi này, mình thề là tên ngốc đó vừa bắn mình!"
+
+    old "Why were we almost shot by a man in a loincloth!?"
+    new "Tại sao chúng ta suýt bị bắn bởi một gã mặc khố!?"
+
+    old "Where does he even keep his gun??"
+    new "Hắn giấu súng ở đâu vậy??"
+
+    old "But I didn't even feel you push me and how did you have the time to knock him out!?"
+    new "Nhưng em còn không cảm nhận được anh đẩy em và làm sao anh kịp hạ gục hắn!?"
+
+    old "Fuck you kid! Someone took a shit on me while I was sleeping and that was the last straw!"
+    new "Mày câm đi nhóc! Có đứa ỉa lên người tao lúc tao đang ngủ và đó là giọt nước tràn ly!"
+
+    old "Oh, wait a minute. Ah shit, I shat myself..."
+    new "Ồ, khoan đã. Ah chết tiệt, tao ỉa ra quần rồi..."
+
+    old "And now I'm all busted up..."
+    new "Và giờ tao bị đánh tơi tả..."
+
+    old "Hahah fuck you, this is different."
+    new "Hahah mày câm đi, chuyện này khác."
+
+    old "Fine, I cried, lets just call the police the half naked man tries to kill us again."
+    new "Được rồi, em đã khóc, gọi cảnh sát đi kẻo gã bán khỏa thân lại cố giết chúng ta."
+
+    old "After police questioning."
+    new "Sau khi cảnh sát thẩm vấn."
+
+    old "Are you guys alright?!"
+    new "Các con có ổn không?!"
+
+    old "Jerry called me and told me what happened."
+    new "Jerry gọi cho mẹ và kể chuyện đã xảy ra."
+
+    old "He said you guys were fine, but you know what a reliable police chief he is..."
+    new "Ông ấy nói các con vẫn ổn, nhưng con biết ông cảnh sát trưởng đó đáng tin đến mức nào rồi..."
+
+    old "Well, they look alright at least."
+    new "Ừm, ít nhất trông chúng vẫn ổn."
+
+    old "If our family survived the cursed child, we can clearly survive some homeless man!"
+    new "Nếu gia đình mình sống sót qua đứa trẻ bị nguyền rủa, thì rõ ràng sống sót qua vài gã vô gia cư là chuyện nhỏ!"
+
+    old "According to Jerry, that was Chris Evans!"
+    new "Theo Jerry, đó là Chris Evans!"
+
