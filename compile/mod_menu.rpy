@@ -37,7 +37,7 @@ init -100 python:
     def mod_get(name, default=0):
         v = getattr(store, name, default)
         if isinstance(v, bool):
-            return "ON" if v else "OFF"
+            return "BẬT" if v else "TẮT"
         return v
 
     def mod_set(name, value):
@@ -84,12 +84,12 @@ screen mod_menu():
         spacing 6
 
         hbox:
-            label "MOD MENU"
-            textbutton "Close" action Hide("mod_menu")
+            label "MENU MOD"
+            textbutton "Đóng" action Hide("mod_menu")
 
         hbox:
-            textbutton "Max Love" action Function(mod_max_love)
-            textbutton "Unlock Routes" action Function(mod_unlock_paths)
+            textbutton "Max tình cảm" action Function(mod_max_love)
+            textbutton "Mở khóa route" action Function(mod_unlock_paths)
 
         viewport:
             scrollbars "vertical"
@@ -99,7 +99,7 @@ screen mod_menu():
             has vbox
             spacing 4
 
-            label "Love Points"
+            label "Điểm tình cảm"
             for name, label in MOD_LOVE_STATS:
                 hbox:
                     text label min_width 120
@@ -109,10 +109,10 @@ screen mod_menu():
                     textbutton "MAX" action SetVariable(name, 100)
                     textbutton "0" action SetVariable(name, 0)
 
-            label "Routes"
+            label "Mở khóa route"
             for name, label in MOD_PATH_FLAGS:
                 hbox:
                     text label min_width 120
                     text str(mod_get(name)) min_width 40
-                    textbutton "ON" action SetVariable(name, True)
-                    textbutton "OFF" action SetVariable(name, False)
+                    textbutton "BẬT" action SetVariable(name, True)
+                    textbutton "TẮT" action SetVariable(name, False)

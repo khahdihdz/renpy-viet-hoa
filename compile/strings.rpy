@@ -837,3 +837,225 @@ translate vietnamese strings:
     old "No thank you"
     new "Không, cảm ơn"
 
+    old "Are you sure you're ok?"
+    new "Em chắc là em ổn chứ?"
+
+    old "I've seen a lot of death in my life and it's rough, if you feel like you need to cry you can let it out."
+    new "Anh đã chứng kiến rất nhiều cái chết trong đời và điều đó rất khó khăn, nếu em muốn khóc thì cứ khóc ra đi."
+
+    old "It always helps."
+    new "Khóc luôn giúp ích."
+
+    old "I just don't understand."
+    new "Em chỉ là không hiểu."
+
+    old "None of this makes sense!"
+    new "Chẳng có gì hợp lý cả!"
+
+    old "Why did he have to die."
+    new "Tại sao anh ấy phải chết."
+
+    old "Of all the people in Walton, why him?"
+    new "Trong tất cả mọi người ở Walton, tại sao lại là anh ấy?"
+
+    old "(She's been holding it in all this time...)"
+    new "(Cô ấy đã kìm nén suốt bấy lâu nay...)"
+
+    old "(Poor girl, she must feel like she's being torn apart on the inside right now...)"
+    new "(Tội nghiệp cô ấy, chắc giờ cô ấy cảm thấy như bị xé nát từ bên trong...)"
+
+    old "It's ok, let it out"
+    new "Không sao đâu, cứ khóc đi"
+
+    old "He was all I had, and now he's gone..."
+    new "Anh ấy là tất cả những gì em có, và giờ anh ấy đã ra đi..."
+
+    old "He had such a bright future ahead of him, he was a good man..."
+    new "Anh ấy có một tương lai tươi sáng phía trước, anh ấy là người tốt..."
+
+    old "He was the best brother I could possibly have had..."
+    new "Anh ấy là người anh trai tốt nhất mà em có thể có..."
+
+    old "He never even had the time to find love and start a family."
+    new "Anh ấy thậm chí còn chưa kịp tìm thấy tình yêu và lập gia đình."
+
+    old "We always talked about how our kids would go to the same school together, we'd bring our family together unlike what our parents did."
+    new "Chúng em luôn nói về việc con cái chúng em sẽ học cùng trường, chúng em sẽ đoàn tụ gia đình không như bố mẹ đã làm."
+
+    old "But now that'll never happen"
+    new "Nhưng giờ điều đó sẽ không bao giờ xảy ra"
+
+    old "(He sounds like a great guy... I wish things had turned out different for them.)"
+    new "(Nghe có vẻ anh ấy là người tuyệt vời... Ước gì mọi chuyện đã khác đi với họ.)"
+
+    old "I can't do anything to bring him back... But I do understand how you feel right now."
+    new "Anh không thể làm gì để đưa anh ấy trở lại... Nhưng anh hiểu cảm giác của em lúc này."
+
+    old "I've lost countless people in my life ever since I was 4."
+    new "Anh đã mất vô số người trong đời kể từ khi anh 4 tuổi."
+
+    old "The best advice I can give you right now, is to not repress your feelings."
+    new "Lời khuyên tốt nhất anh có thể cho em lúc này là đừng kìm nén cảm xúc."
+
+    old "Everything you feel right now is completely natural."
+    new "Mọi thứ em cảm thấy lúc này hoàn toàn là tự nhiên."
+
+    old "It may hurt, but pushing those feelings back will only delay the healing."
+    new "Có thể sẽ đau, nhưng kìm nén những cảm xúc đó chỉ làm chậm quá trình chữa lành."
+
+    old "You'll never really get over the grief, but trust me when I tell you, it does get better."
+    new "Em sẽ không bao giờ thực sự vượt qua nỗi đau, nhưng tin anh đi, mọi thứ sẽ tốt hơn."
+
+    old "Keep your brother in your heart, that's the best way you can have him live on."
+    new "Hãy giữ anh trai em trong tim, đó là cách tốt nhất để anh ấy sống mãi."
+
+    old "Live your life in his honour. Live a life that would make him proud and you'll see, all the memories that may be painful to you now, will be memories you treasure and help you move forward."
+    new "Hãy sống vì anh ấy. Sống một cuộc đời khiến anh ấy tự hào và em sẽ thấy, tất cả những ký ức có thể đau đớn với em lúc này sẽ trở thành ký ức em trân trọng và giúp em tiến về phía trước."
+
+    old "Thank you..."
+    new "Cảm ơn anh..."
+
+    old "I don't know what I would have done if I hadn't met you and your family..."
+    new "Em không biết em sẽ thế nào nếu không gặp anh và gia đình anh..."
+
+    old "You're really nice [p]"
+    new "Anh thật sự rất tốt [p]"
+
+    old "I just met you today but I'm already grateful you're in my life."
+    new "Em mới gặp anh hôm nay nhưng em đã biết ơn vì anh xuất hiện trong đời em."
+
+    old "I'm glad I could be here for you when this happened."
+    new "Anh mừng vì có thể ở bên em khi chuyện này xảy ra."
+
+    old "I'm gonna try to get some sleep now."
+    new "Giờ em sẽ cố ngủ một chút."
+
+    old "Goodnight [p]."
+    new "Chúc ngủ ngon [p]."
+
+    old "Goodnight [a]."
+    new "Chúc ngủ ngon [a]."
+
+    old "(I should probably go to bed too.)"
+    new "(Chắc mình cũng nên đi ngủ.)"
+
+    old "(I don't know what got into me but I'm glad I went for it.)"
+    new "(Không biết cái gì đã xâm chiếm mình nhưng mừng vì đã làm vậy.)"
+
+    old "Thank you, I needed this right now..."
+    new "Cảm ơn, lúc này em cần điều này..."
+
+    old "(Shit I got a boner...)"
+    new "(Chết tiệt, mình cương rồi...)"
+
+    old "I'm sorry [a] I can ex-"
+    new "Xin lỗi [a] anh có thể-"
+
+    old "Are you sure you-"
+    new "Em chắc là em-"
+
+    old "Shhh."
+    new "Suỵt."
+
+    old "Just enjoy this moment together..."
+    new "Hãy tận hưởng khoảnh khắc này cùng nhau..."
+
+    old "(What do I do?)"
+    new "(Mình phải làm gì đây?)"
+
+    old "(This is my first time. At least she seems to be taking the lead.)"
+    new "(Đây là lần đầu của mình. Ít nhất cô ấy có vẻ đang dẫn dắt.)"
+
+    old "Are you ready?"
+    new "Anh sẵn sàng chưa?"
+
+    old "I am."
+    new "Anh sẵn sàng."
+
+    old "(Holy shit I'm finally having sex!)"
+    new "(Chết tiệt cuối cùng mình cũng được làm tình!)"
+
+    old "(She's so tight!)"
+    new "(Cô ấy thật khít!)"
+
+    old "You're so big!"
+    new "Anh to quá!"
+
+    old "You're filling me completely!"
+    new "Anh lấp đầy em hoàn toàn!"
+
+    old "Fuck..."
+    new "Chết tiệt..."
+
+    old "Keep going!"
+    new "Tiếp tục đi!"
+
+    old "Take me from behind!"
+    new "Làm em từ phía sau!"
+
+    old "Ahh fuck!"
+    new "Ahh chết tiệt!"
+
+    old "Yes keep going!"
+    new "Đúng vậy, tiếp tục đi!"
+
+    old "Oh my god you're so good!"
+    new "Ôi chúa ơi anh giỏi quá!"
+
+    old "Deeper!"
+    new "Sâu hơn!"
+
+    old "Faster!"
+    new "Nhanh hơn!"
+
+    old "Oh my god this is incredible!"
+    new "Ôi chúa ơi thật tuyệt vời!"
+
+    old "I'm gonna cum!"
+    new "Em sắp ra rồi!"
+
+    old "Me too!"
+    new "Anh cũng vậy!"
+
+    old "Cum where you want, I don't care!"
+    new "Ra ở đâu tùy anh, em không quan tâm!"
+
+    old "Thank you [p]"
+    new "Cảm ơn [p]"
+
+    old "I needed that."
+    new "Em cần điều đó."
+
+    old "Like we said earlier today, anything you need we'll do for you."
+    new "Như chúng em đã nói hôm nay, anh cần gì chúng em cũng sẽ làm cho anh."
+
+    old "I think I might need that more often then."
+    new "Vậy chắc anh sẽ cần điều đó thường xuyên hơn."
+
+    old "I'll be ready anytime."
+    new "Em sẵn sàng bất cứ lúc nào."
+
+    old "I'm exhausted now..."
+    new "Giờ em kiệt sức rồi..."
+
+    old "Thank you [p]."
+    new "Cảm ơn [p]."
+
+    old "I'm exhausted now, I should go clean up..."
+    new "Giờ em kiệt sức rồi, em nên đi dọn dẹp..."
+
+    old "Thank you."
+    new "Cảm ơn anh."
+
+    old "I'm gonna go sleep now."
+    new "Giờ em đi ngủ đây."
+
+    old "Goodnight [a]!"
+    new "Chúc ngủ ngon [a]!"
+
+    old "What's up? What did you want to talk about?"
+    new "Có chuyện gì? Anh muốn nói chuyện gì?"
+
+    old "There's no easy way to say this so I'll just get out with it."
+    new "Không có cách nào dễ dàng để nói điều này nên anh sẽ nói thẳng."
+
