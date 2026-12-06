@@ -1416,6 +1416,354 @@ translate vietnamese strings:
     old "Get in here!"
     new "Vào đây!"
 
+    old "(She smells so good...)"
+    new "(Cô ấy thơm quá...)"
+
+    old "(I shouldn't be thinking this way about my sister, but I can't help it.)"
+    new "(Mình không nên nghĩ về em gái mình như vậy, nhưng mình không thể kìm được.)"
+
+    old "(I'm starting to get an erection. This isn't good, I need to stop this hug before it-)"
+    new "(Mình bắt đầu cương rồi. Không ổn, mình cần dừng cái ôm này trước khi nó-)"
+
+    old "(Fuck! Too late, there's no way she doesn't feel that...)"
+    new "(Chết tiệt! Muộn rồi, chắc chắn cô ấy cảm nhận được...)"
+
+    old "(What is she going to think..?)"
+    new "(Cô ấy sẽ nghĩ gì đây..?)"
+
+    old "Sorry about that..."
+    new "Xin lỗi về chuyện đó..."
+
+    old "It's ok. It's uh... It's just morning wood."
+    new "Không sao đâu. Nó là... ờ... chỉ là cương cứng buổi sáng thôi."
+
+    old "Let's just pretend it didn't happen..."
+    new "Cứ coi như chuyện đó chưa xảy ra đi..."
+
+    old "You should go see the girls, it's almost noon."
+    new "Em nên đi gặp các cô gái đi, sắp trưa rồi."
+
+    old "They'll be glad to have you back already."
+    new "Họ sẽ mừng vì em đã trở lại."
+
+    old "[cam] should be back soon as well... She'll keep you busy for a while, so get to it!"
+    new "[cam] cũng sắp về rồi... Cô ấy sẽ giữ em bận rộn một lúc, nên đi đi!"
+
+    old "I might join you later, for now, I have some things to do..."
+    new "Có thể lát chị sẽ tham gia cùng, còn giờ chị có vài việc phải làm..."
+
+    old "Alright, I'll go check on the girls."
+    new "Được rồi, em sẽ đi xem các cô gái."
+
+    old "Hey [c], it's [p]! I haven't seen you since the project, is this a bad time?"
+    new "Này [c], là [p] đây! Từ hôm dự án đến giờ chưa gặp cậu, giờ có tiện không?"
+
+    old "No, it's fine."
+    new "Không, không sao đâu."
+
+    old "*Deep breath out* (That's a relief, I was sure she'd turn me away.)"
+    new "*Thở phào* (Nhẹ nhõm thật, mình cứ tưởng cô ấy sẽ đuổi mình đi.)"
+
+    old "You sound relieved."
+    new "Giọng cậu nghe có vẻ nhẹ nhõm."
+
+    old "I am, I was sure you were pissed at me."
+    new "Đúng vậy, mình cứ tưởng cậu giận mình."
+
+    old "How could I be pissed at a guy wearing a skintight Power Rangers bodysuit?"
+    new "Sao tôi có thể giận một anh chàng mặc đồ bó Power Rangers được?"
+
+    old "You look like an idiot."
+    new "Trông cậu như thằng ngốc."
+
+    old "Oh trust me, I know."
+    new "Ồ tin tôi đi, tôi biết."
+
+    old "I was never mad at you [p], I was just overwhelmed."
+    new "Tôi chưa bao giờ giận cậu [p], chỉ là tôi bị choáng ngợp thôi."
+
+    old "You really cared that much? I... Thank you."
+    new "Cậu thật sự quan tâm nhiều vậy sao? Tôi... Cảm ơn cậu."
+
+    old "I get it, I still don't completely understand what happened."
+    new "Tôi hiểu, tôi vẫn chưa hoàn toàn hiểu chuyện đã xảy ra."
+
+    old "What I saw would have been a lot for anybody to handle..."
+    new "Những gì tôi thấy sẽ là quá sức với bất kỳ ai..."
+
+    old "I was concerned about you. When you stopped coming to school, I didn't know if you were alright."
+    new "Tôi lo cho cậu. Khi cậu nghỉ học, tôi không biết cậu có ổn không."
+
+    old "I also didn't know how to approach you after that so I gave you some space..."
+    new "Tôi cũng không biết cách tiếp cận cậu sau chuyện đó nên đã cho cậu chút không gian..."
+
+    old "You did the right thing, it's been years since that last happened and I've been pretty good at blocking out those memories for a while."
+    new "Cậu đã làm đúng, đã nhiều năm kể từ lần cuối chuyện đó xảy ra và tôi khá giỏi trong việc chặn những ký ức đó một thời gian."
+
+    old "If you don't mind me asking, what exactly happened? Were those people your parents?"
+    new "Nếu cậu không phiền tôi hỏi, chính xác đã xảy ra chuyện gì? Những người đó là bố mẹ cậu sao?"
+
+    old "It's complicated..."
+    new "Phức tạp lắm..."
+
+    old "I'll explain it to you, but not here. Can we meet some time later tonight?"
+    new "Tôi sẽ giải thích cho cậu, nhưng không phải ở đây. Tối nay chúng ta gặp nhau được không?"
+
+    old "I owe you an explanation."
+    new "Tôi nợ cậu một lời giải thích."
+
+    old "Thank you, I'll shoot you a text later to arrange a time and place."
+    new "Cảm ơn, lát tôi nhắn cậu để sắp xếp thời gian địa điểm."
+
+    old "See you then I guess, I'll text you to arrange it."
+    new "Vậy hẹn gặp lại, tôi sẽ nhắn cậu để sắp xếp."
+
+    old "Oh crap, it's my turn soon!"
+    new "Ôi không, sắp đến lượt mình rồi!"
+
+    old "You're performing?"
+    new "Cậu biểu diễn à?"
+
+    old "Yeah, it wasn't really planned... Any tips?"
+    new "Ừ, cũng không có kế hoạch gì... Có mẹo gì không?"
+
+    old "Uhmm, don't hold back I guess?"
+    new "Uhmm, đừng giữ sức chăng?"
+
+    old "That was probably shitty advice."
+    new "Lời khuyên đó chắc tệ lắm."
+
+    old "Actually no! That's perfect! You just gave me an idea!"
+    new "Thật ra không! Hoàn hảo! Cậu vừa cho tôi một ý tưởng!"
+
+    old "Thanks [c]!"
+    new "Cảm ơn [c]!"
+
+    old "You're welcome, I guess? Good luck."
+    new "Không có gì, chắc vậy? Chúc may mắn."
+
+    old "(This bonfire is a lot bigger than I had expected!)"
+    new "(Đống lửa trại này lớn hơn mình tưởng nhiều!)"
+
+    old "(Is it the right one though? I don't see [c] anywhere)"
+    new "(Nhưng có đúng đống lửa không nhỉ? Mình không thấy [c] đâu cả)"
+
+    old "(Well it's pretty big, she's probably behind the fire.)"
+    new "(Ừm nó khá lớn, chắc cô ấy ở phía sau đống lửa.)"
+
+    old "(There she is!)"
+    new "(Cô ấy kia rồi!)"
+
+    old "Hey [c], how are you?"
+    new "Này [c], cậu khỏe không?"
+
+    old "Pretty good, there's a lot of people from out of town who don't know me."
+    new "Khá tốt, có nhiều người từ nơi khác đến không biết tôi."
+
+    old "It's nice not being avoided like the plague for once."
+    new "Thật tốt khi không bị né tránh như bệnh dịch một lần."
+
+    old "I can imagine."
+    new "Tôi có thể tưởng tượng."
+
+    old "You changed costumes?"
+    new "Cậu đổi trang phục à?"
+
+    old "I put on such an amazing performance that my costume couldn't contain me anymore."
+    new "Tôi biểu diễn tuyệt đến mức trang phục không thể chứa nổi tôi nữa."
+
+    old "What?"
+    new "Gì cơ?"
+
+    old "Uhh, it ripped."
+    new "Uhh, nó rách rồi."
+
+    old "That makes more sense."
+    new "Nghe hợp lý hơn rồi."
+
+    old "Same thing happened to mine actually, I tripped and one of the straps ripped. I was lucky an old man was there to give me his coat to cover up."
+    new "Thật ra của tôi cũng vậy, tôi vấp và một dây áo bị rách. May là có ông già cho tôi mượn áo khoác để che."
+
+    old "Thankfully I still had last year's costume at home."
+    new "May là tôi vẫn còn trang phục năm ngoái ở nhà."
+
+    old "It looks good on you."
+    new "Trông hợp với cậu."
+
+    old "Thanks [c], and you look beautiful in your costume."
+    new "Cảm ơn [c], và cậu trông xinh đẹp trong trang phục đó."
+
+    old "It'd probably be better if you took off the helmet while we talk though."
+    new "Nhưng có lẽ tốt hơn nếu cậu bỏ mũ giáp ra khi nói chuyện."
+
+    old "Oh right, my bad!"
+    new "Ồ phải rồi, lỗi của tôi!"
+
+    old "Much better."
+    new "Tốt hơn nhiều."
+
+    old "So..."
+    new "Vậy..."
+
+    old "I'm not sure how to begin explaining what happened the other day."
+    new "Tôi không chắc bắt đầu giải thích chuyện hôm trước thế nào."
+
+    old "It's alright, just start at the beginning."
+    new "Không sao, cứ bắt đầu từ đầu đi."
+
+    old "The very beginning?"
+    new "Ngay từ đầu luôn?"
+
+    old "Alright, so when my parents were together, they loved each other very much. When a man and a woman love each other, the man inser-"
+    new "Được rồi, khi bố mẹ tôi ở bên nhau, họ rất yêu nhau. Khi một người đàn ông và một người phụ nữ yêu nhau, người đàn ông đưa-"
+
+    old "Woah woah, maybe not the very beginning!"
+    new "Woah woah, có lẽ không phải từ đầu luôn!"
+
+    old "*Giggles* Don't worry, I'm just messing with you."
+    new "*Khúc khích* Đừng lo, tôi chỉ trêu cậu thôi."
+
+    old "(This is probably the first time I've seen her crack a joke.)"
+    new "(Đây có lẽ là lần đầu mình thấy cô ấy đùa.)"
+
+    old "(She seems so much happier when people aren't avoiding her.)"
+    new "(Cô ấy có vẻ hạnh phúc hơn nhiều khi mọi người không né tránh cô ấy.)"
+
+    old "For real now."
+    new "Nghiêm túc đây."
+
+    old "I don't have that many memories from before my mother's death."
+    new "Tôi không có nhiều ký ức trước khi mẹ tôi mất."
+
+    old "I do remember a few things that give me a general idea of what I am though."
+    new "Nhưng tôi nhớ vài điều cho tôi ý niệm chung về bản thân mình."
+
+    old "I remember my mom being able to do things that regular people could never do."
+    new "Tôi nhớ mẹ tôi có thể làm những điều người thường không bao giờ làm được."
+
+    old "It might sound crazy but it was basically magic."
+    new "Nghe có vẻ điên rồ nhưng về cơ bản đó là phép thuật."
+
+    old "Don't worry about sounding crazy, I'm very open minded about these things."
+    new "Đừng lo nghe điên rồ, tôi rất cởi mở về những chuyện này."
+
+    old "Alright, she used to tell me that one day when I grow up, I'd be able to do similar things as well."
+    new "Được rồi, bà ấy từng nói rằng một ngày khi tôi lớn, tôi cũng sẽ làm được những điều tương tự."
+
+    old "She promised that she would teach me when the time came."
+    new "Bà ấy hứa sẽ dạy tôi khi thời điểm đến."
+
+    old "She died before that became possible..."
+    new "Bà ấy mất trước khi điều đó thành hiện thực..."
+
+    old "I'm sorry to ask this, but I'm assuming what I saw was your memories?"
+    new "Xin lỗi vì hỏi điều này, nhưng tôi đoán những gì tôi thấy là ký ức của cậu?"
+
+    old "It's okay, I told you I would give you answers."
+    new "Không sao, tôi đã nói sẽ cho cậu câu trả lời."
+
+    old "But yes, that's my memory of my mother's death."
+    new "Nhưng đúng vậy, đó là ký ức của tôi về cái chết của mẹ tôi."
+
+    old "I don't know when it started, but eventually everytime I would think of something I wish I couldn't remember, that would happen."
+    new "Tôi không biết nó bắt đầu từ khi nào, nhưng dần dần mỗi khi tôi nghĩ về điều gì đó tôi ước mình không nhớ, chuyện đó lại xảy ra."
+
+    old "A black haze would appear around me and the person closest to me would see what I was thinking of."
+    new "Một làn sương đen xuất hiện quanh tôi và người gần tôi nhất sẽ thấy điều tôi đang nghĩ."
+
+    old "(Something she wishes she couldn't remember...)"
+    new "(Điều gì đó cô ấy ước mình không nhớ...)"
+
+    old "Do you know what would cause it?"
+    new "Cậu có biết nguyên nhân gây ra nó không?"
+
+    old "For a long time I wasn't sure."
+    new "Trong một thời gian dài tôi không chắc."
+
+    old "After it happened with you though, I finally started making sense of it."
+    new "Nhưng sau khi chuyện đó xảy ra với cậu, cuối cùng tôi đã bắt đầu hiểu ra."
+
+    old "I remember getting angry at the memory, my entire focus was on it and I just wanted to get it out of my head."
+    new "Tôi nhớ mình đã tức giận với ký ức đó, toàn bộ sự tập trung đổ dồn vào nó và tôi chỉ muốn tống nó ra khỏi đầu."
+
+    old "As soon as I started thinking \"Get out\", that's when the haze appeared and you saw it."
+    new "Ngay khi tôi bắt đầu nghĩ \"Cút ra\", đó là lúc làn sương xuất hiện và cậu thấy nó."
+
+    old "(That's really interesting actually... Can Ichor affect intangible things like thoughts and memories?)"
+    new "(Thật ra điều đó rất thú vị... Ichor có thể ảnh hưởng đến những thứ vô hình như suy nghĩ và ký ức không?)"
+
+    old "(Her sole focus was on the memory while she was thinking \"Get out\" to herself... It seems like that's the only likely explanation.)"
+    new "(Cô ấy chỉ tập trung vào ký ức trong khi tự nghĩ \"Cút ra\"... Có vẻ đó là lời giải thích khả dĩ duy nhất.)"
+
+    old "You don't have to answer if you don't want to keep talking about this, but what were your parents trying to do in your memory?"
+    new "Cậu không cần trả lời nếu không muốn nói tiếp, nhưng bố mẹ cậu đã cố làm gì trong ký ức của cậu?"
+
+    old "I'm not sure. I can make a guess based on what I remember though."
+    new "Tôi không chắc. Nhưng tôi có thể đoán dựa trên những gì tôi nhớ."
+
+    old "I was young at the time but some of those memories are cemented in my mind like they happened yesterday."
+    new "Lúc đó tôi còn nhỏ nhưng vài ký ức đó khắc sâu trong tâm trí tôi như thể mới xảy ra hôm qua."
+
+    old "I remember that my mom was sick. She didn't want me to know how bad it had gotten but I overheard anyways."
+    new "Tôi nhớ mẹ tôi bị bệnh. Bà không muốn tôi biết nó tệ đến mức nào nhưng tôi vẫn nghe lỏm được."
+
+    old "It was terminal, there was no chance of survival."
+    new "Đó là bệnh nan y, không có cơ hội sống sót."
+
+    old "I remember her arguing with my dad one night, she wanted to summon one of the Norns in hopes that her fate could be avoided, but my father was scared of the risks."
+    new "Tôi nhớ một đêm bà cãi nhau với bố tôi, bà muốn triệu hồi một trong các Norn với hy vọng tránh được số phận, nhưng bố tôi sợ rủi ro."
+
+    old "She desperately wanted to do it anyways, I remember her saying that she still had so much to teach me about life and magic."
+    new "Dù sao bà vẫn tuyệt vọng muốn làm, tôi nhớ bà nói bà vẫn còn nhiều điều muốn dạy tôi về cuộc sống và phép thuật."
+
+    old "She had yet to see me grow up and she was so sure I'd \"become someone amazing\". She wanted to be there to support and care for me."
+    new "Bà chưa kịp thấy tôi lớn và bà rất chắc chắn tôi sẽ \"trở thành người tuyệt vời\". Bà muốn ở đó để ủng hộ và chăm sóc tôi."
+
+    old "*Sniffles*"
+    new "*Sụt sịt*"
+
+    old "Are you okay [c]?"
+    new "Cậu ổn không [c]?"
+
+    old "I- I'm fine. I can keep it in. {size=-20}I always do{/size}."
+    new "T- Tôi ổn. Tôi có thể kìm lại. {size=-20}Tôi luôn làm vậy{/size}."
+
+    old "While my mother had knowledge about magic, her knowledge was probably pretty limited."
+    new "Dù mẹ tôi có kiến thức về phép thuật, kiến thức của bà có lẽ khá hạn chế."
+
+    old "That's probably why my father was scared of the risks of doing something as big as attempting to summon a Norn."
+    new "Đó có lẽ là lý do bố tôi sợ rủi ro khi làm điều lớn như cố triệu hồi một Norn."
+
+    old "My father was right to be scared."
+    new "Bố tôi sợ là đúng."
+
+    old "When they tried to summon the Norn, something went wrong."
+    new "Khi họ cố triệu hồi Norn, có điều gì đó đã sai."
+
+    old "The being that was summoned ended up possessing my mother's body and it did something to my father."
+    new "Thực thể được triệu hồi đã chiếm lấy cơ thể mẹ tôi và nó đã làm gì đó với bố tôi."
+
+    old "I don't know what happened, but he wasn't himself anymore. I barely even consider him my father after that night."
+    new "Tôi không biết chuyện gì đã xảy ra, nhưng ông ấy không còn là chính mình nữa. Tôi thậm chí khó coi ông ấy là bố tôi sau đêm đó."
+
+    old "He started aging really fast and started acting more and more insane as more time passed."
+    new "Ông ấy bắt đầu già đi rất nhanh và càng lúc càng hành động điên loạn theo thời gian."
+
+    old "(Sounds like he might have had his soul drained.)"
+    new "(Nghe như ông ấy có thể đã bị rút cạn linh hồn.)"
+
+    old "I didn't recognize him anymore."
+    new "Tôi không còn nhận ra ông ấy nữa."
+
+    old "The father I knew was the nicest man in the world. He did everything in his power to make sure I was happy, safe, and felt loved."
+    new "Người bố tôi từng biết là người đàn ông tốt bụng nhất thế gian. Ông làm mọi thứ trong khả năng để đảm bảo tôi hạnh phúc, an toàn và được yêu thương."
+
+    old "But after that night, I saw no love when I looked in his eyes."
+    new "Nhưng sau đêm đó, tôi không còn thấy tình yêu khi nhìn vào mắt ông ấy."
+
+    old "In fact, aside from the aging, he looked normal everywhere but his eyes."
+    new "Thật ra, ngoài việc già đi, ông ấy trông bình thường ở mọi nơi trừ đôi mắt."
+
     old "WARNING: This game is inspired by mythological figures and stories from religions and cultures across the world."
     new "CẢNH BÁO: Trò chơi này lấy cảm hứng từ các nhân vật thần thoại và câu chuyện từ các tôn giáo và nền văn hóa trên khắp thế giới."
 
