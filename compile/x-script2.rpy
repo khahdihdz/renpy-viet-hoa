@@ -381,7 +381,7 @@ label v2_start:
             with dissolve
             e "I'm sorry ok... I didn't think your dick would be hanging out like that."
             show expression ("sm40.webp")
-            "Classmate" "What?"
+            "Classmate" "Gì cơ?"
             show expression ("sm41.webp")
             p "Gì cơ?"
             e "..."
@@ -1684,7 +1684,7 @@ label Book_Timestop:
 
     p "What did you do that for?"
     p "(And why doesn't it hurt?)"
-    m "Fuck!"
+    m "Chết tiệt!"
     show expression ("jade17.webp")
     with dissolve
     p "Are you ok?"
@@ -1727,7 +1727,7 @@ label Book_Timestop:
     " "
     show expression ("jade27.webp")
     with dissolve
-    m "That was incredible!"
+    m "Thật phi thường!"
     scene expression ("jade28.webp")
     with dissolve
     m "Are you winded at all?"

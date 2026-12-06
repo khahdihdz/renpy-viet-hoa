@@ -3,79 +3,79 @@ label meetFairyQueen:
     play music "audio/songs/silentForest.mp3"
     show black with fade
     scene meetfairyqueen1 with fade
-    p "(Is this the place?)"
-    p "(Everything around it is lighting up, I don't see any fairies though...)"
-    p "(Are they sleeping?)"
-    "Feminine Voice" "Who goes there!?"
-    p "Hello? Who are you? Come out!"
-    tita "You dare disrespect [tita], {i}Almighty Queen of the Fairies{/i}?!"
-    tita "You're gonna get it now!"
-    p "(Oh crap, should I run?)"
-    tita "You don't even respect me enough to look at me?"
-    tita "That's it, get ready for my Titanium Fist!"
-    p "I don't even know where you are!"
-    p "(Hold on, I feel something approaching... My shin?)"
+    p "(Đây có phải chỗ đó không?)"
+    p "(Mọi thứ xung quanh đang phát sáng, nhưng mình không thấy tiên nào...)"
+    p "(Họ đang ngủ sao?)"
+    "Feminine Voice" "Ai đi đến đó!?"
+    p "Xin chào? Bạn là ai? Ra đây!"
+    tita "Ngươi dám bất kính với [tita], {i}Nữ Hoàng Toàn Năng của các Tiên{/i}?!"
+    tita "Ngươi sắp ăn đòn rồi!"
+    p "(Ôi không, mình có nên chạy không?)"
+    tita "Ngươi còn không đủ tôn trọng để nhìn ta?"
+    tita "Đủ rồi, chuẩn bị đón Nắm Đấm Titan của ta!"
+    p "Tôi còn không biết bạn ở đâu!"
+    p "(Khoan, mình cảm thấy thứ gì đó đến gần... Ống chân mình?)"
     play sound "audio/punch.mp3"
     show meetfairyqueen2 with d3
-    tita "*Grunt*"
+    tita "*Rên*"
     show meetfairyqueen3 with dis
     tita "Oww!"
     p "Hử..."
-    p "(I guess I had nothing to fear.)"
+    p "(Chắc mình chẳng có gì phải sợ.)"
     scene meetfairyqueen4 with fade
-    tita "Let me go! I can fly for myself!"
+    tita "Thả ta ra! Ta có thể tự bay!"
     show meetfairyqueen5 with dis
-    tita "First you disrespect me, then you grab me?"
-    tita "You're in a lot of trouble, what do you have to say for yourself?"
+    tita "Trước hết ngươi bất kính, giờ còn tóm ta?"
+    tita "Ngươi gặp rắc rối lớn rồi, ngươi có gì để nói không?"
     show meetfairyqueen6 with d3
-    p "I'm sorry, I'm new around here, I didn't mean to disrespect you."
-    p "Is there any way I can make it up to you?"
+    p "Tôi xin lỗi, tôi mới đến đây, tôi không cố ý bất kính."
+    p "Có cách nào tôi có thể chuộc lỗi không?"
     show meetfairyqueen7 with d3
-    tita "Hmph!"
+    tita "Hừ!"
     show meetfairyqueen8 with d3
     tita "..."
     show meetfairyqueen9 with d3
-    tita "Maybe there is one way."
+    tita "Có lẽ có một cách."
     hide meetfairyqueen9 with d3
-    p "Tell me, I'll see what I can do."
+    p "Nói đi, tôi sẽ xem có thể làm gì."
     show meetfairyqueen9 with d3
-    tita "The fairies are getting weak. You're strong."
+    tita "Các tiên đang yếu dần. Ngươi thì mạnh."
     hide meetfairyqueen9 with d3
     p "Ok?"
     show meetfairyqueen9 with d3
-    tita "My children all hid when they felt you approaching. The new fairies need to be stronger to protect our home."
+    tita "Con cái ta đều trốn khi cảm thấy ngươi đến gần. Các tiên mới cần mạnh hơn để bảo vệ nhà của chúng ta."
     hide meetfairyqueen9 with d3
-    p "Soooo... How do I help with that?"
+    p "Vậy đó... Tôi giúp bằng cách nào?"
     show meetfairyqueen10 with d3
-    tita "Do I have to spell it out for you!"
+    tita "Ta phải nói rõ ra cho ngươi à!"
     show meetfairyqueen11 with d3
-    tita "{size=-10}I'll give you permission to impregnate me...{/size}"
+    tita "{size=-10}Ta sẽ cho phép ngươi làm ta mang thai...{/size}"
     show meetfairyqueen12 with d3
-    p "You're cute and all, but how would I even fit?"
+    p "Bạn dễ thương thật, nhưng làm sao tôi vừa được?"
     show meetfairyqueen13 with d3
-    tita "I'll..."
+    tita "Ta sẽ..."
     show meetfairyqueen14 with d3
-    tita "I'll make it work!"
-    tita "Do you accept my gift?"
+    tita "Ta sẽ làm cho nó vừa!"
+    tita "Ngươi có chấp nhận món quà của ta không?"
     show meetfairyqueen15 with d3
-    p "(Sheesh, she needs to chill out a bit.)"
-    p "(Do I want to do this though? It could be interesting...)"
+    p "(Trời ạ, cô ấy cần bình tĩnh lại chút.)"
+    p "(Nhưng mình có muốn làm chuyện này không? Có thể thú vị đấy...)"
     menu:
         "Chấp nhận":
-            p "Let's do it."
+            p "Làm thôi."
             show meetfairyqueen17 with d3
             tita "Yay!"
             p "(Yay?)"
             show meetfairyqueen18 with d3
-            tita "*Clears throat* I mean good!"
-            tita "Lie down and get naked, I can handle this."
+            tita "*Hắng giọng* Ý ta là tốt!"
+            tita "Nằm xuống và cởi đồ ra, ta có thể xử lý chuyện này."
         "Từ chối":
 
 
             hide meetfairyqueen15 with d3
-            tita "Fine! Then leave!"
+            tita "Được! Vậy thì đi đi!"
             show meetfairyqueen16 with d3
-            p "(Well, that was something...)"
+            p "(Ừm, chuyện đó thật là...)"
             stop music fadeout 2.0
             jump afterFairyMeetSleep
 
@@ -83,33 +83,33 @@ label fairyQueenFirstFuck:
     scene meetfairyqueen19 with fade
     tita "..."
     show fairyqueenfirst1 with d3
-    tita "It's a little bigger than I expected..."
+    tita "Nó hơi to hơn ta tưởng..."
     show fairyqueenfirst2 with d3
-    tita "I can still do this. Get ready."
+    tita "Ta vẫn làm được. Chuẩn bị đi."
     show fairyQueenHugjob with dis
-    p "(It kind of tickles.)"
-    p "(I can't say it feels bad though!)"
-    tita "It's so warm... "
-    tita "You better thank me later!"
+    p "(Nó hơi buồn buồn.)"
+    p "(Nhưng không thể nói là cảm giác tệ!)"
+    tita "Nó ấm quá... "
+    tita "Ngươi tốt hơn nên cảm ơn ta sau!"
     p "..."
     scene fairyqueenfirst3 with fade
-    tita "I'm putting it in."
-    p "(There's no way this'll work...)"
-    tita "You better make it quick!"
+    tita "Ta đang cho vào."
+    p "(Không đời nào chuyện này thành công...)"
+    tita "Ngươi nên nhanh lên!"
     show fairyQueenFuck1 with dis
-    p "(How..?)"
+    p "(Làm sao..?)"
     tita "Ah!"
-    p "Holy shit you're tight!"
+    p "Chết tiệt bạn khít thật!"
     tita "Có!"
-    p "(By fairy standards though, she must be pretty fucking loose...)"
-    p "(Oh well, it works out for me.)"
-    p "Does it hurt!"
-    tita "N- No! Y- You can't hurt me!"
-    tita "*Panting*"
-    p "(Is she going to pass out?)"
-    p "(There's no way she can breathe properly right now...)"
+    p "(Nhưng theo tiêu chuẩn tiên, chắc cô ấy rất lỏng...)"
+    p "(Ồ, dù sao cũng hợp với mình.)"
+    p "Có đau không!"
+    tita "K- Không! N- Ngươi không thể làm ta đau!"
+    tita "*Thở hổn hển*"
+    p "(Cô ấy sắp ngất sao?)"
+    p "(Không thể nào cô ấy thở bình thường lúc này...)"
     tita "Ahhhh!"
-    tita "Fuck!"
+    tita "Chết tiệt!"
     p "(I'm not gonna last much longer, she's way too tight.)"
     p "(I'm almost overstimulated.)"
     p "[tita] I'm gonna cum!"

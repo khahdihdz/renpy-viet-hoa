@@ -223,19 +223,19 @@ label efuckfirst:
 
     scene EmInsert with dis
 
-    p "(She's so wet, this is incredible!)"
+    p "(Cô ấy ướt quá, thật tuyệt vời!)"
 
     scene eSlow with dis
-    p "(It clearly hurts but she's taking it well.)"
+    p "(Rõ ràng là đau nhưng cô ấy chịu đựng tốt.)"
     e "Ahhh..."
-    p "Just take it nice and slow."
-    p "(I'll have to be careful not to hurt her, this is her first time and with my powers, I could break her.)"
-    e "It hurts less now."
+    p "Cứ từ từ và nhẹ nhàng thôi."
+    p "(Mình phải cẩn thận đừng làm cô ấy đau, đây là lần đầu của cô ấy và với sức mạnh của mình, mình có thể làm cô ấy gãy.)"
+    e "Giờ đỡ đau hơn rồi."
     e "Ahhh..."
-    e "It's starting to feel really good, I think we can speed up a bit."
+    e "Bắt đầu thấy thật sự dễ chịu rồi, em nghĩ chúng ta có thể nhanh hơn một chút."
     scene eReverseCowgirl with fade
-    p "(She's really tight, I hope she's not overdoing it.)"
-    p "(It feels incredible though!)"
+    p "(Cô ấy thật khít, mình hy vọng cô ấy không cố quá.)"
+    p "(Nhưng cảm giác tuyệt vời!)"
     e "Ahhh!"
     scene eReverseCowgirl2 with fade
     " "
@@ -243,9 +243,9 @@ label efuckfirst:
     " "
 
     e "Ahhh!"
-    e "I think..."
-    e "I think I'm gonna cum!"
-    p "(Thank god, I couldn't hold it much longer.)"
+    e "Em nghĩ..."
+    e "Em nghĩ em sắp ra rồi!"
+    p "(Ơn trời, mình không thể nhịn lâu hơn nữa.)"
     p "Anh cũng vậy!"
     scene eReverseCowgirl3 with flash
     scene eReverseCowgirl3 with flash
@@ -253,60 +253,60 @@ label efuckfirst:
     e "Ahhhhh!"
     scene eDone with flash
 
-    e "*Deep breaths*"
+    e "*Thở sâu*"
 
     scene emn66 with dis
-    e "That was amazing [p]!"
-    e "I'm glad I waited for you."
+    e "Thật tuyệt vời [p]!"
+    e "Em mừng vì đã chờ anh."
     show emn67 with d5
-    p "You were incredible!"
+    p "Anh thật phi thường!"
     $ renpy.end_replay()
     menu:
         "Anh yêu em [e]":
             $ e_love += 2
 
-            p "I love you [e]."
+            p "Anh yêu em [e]."
             show emn68 with d5
-            e "Me too [p]."
+            e "Em cũng vậy [p]."
         "Đừng nói gì thêm":
 
             show emn68 with d5
             e "Mhmm!"
     show emn69 with d5
-    e "I wish tonight would never end..."
+    e "Em ước đêm nay không bao giờ kết thúc..."
     show emn70 with d5
-    p "Same, tonight has been incredible."
+    p "Anh cũng vậy, đêm nay thật tuyệt vời."
     hide emn70 with d5
-    e "It really has."
+    e "Thật sự là vậy."
     e "..."
     scene emn66 with d5
-    e "Soooo..."
+    e "Vậy đó..."
     show emn71 with d5
-    e "What are we gonna tell the others..?"
-    e "Do we keep this between us for now?"
+    e "Chúng ta sẽ nói gì với mọi người..?"
+    e "Chúng ta giữ bí mật giữa hai người thôi nhé?"
     show emn72 with d5
-    p "(Right... I don't know how everyone will take this news...)"
-    p "([m] will probably be ok with it though, she's been nudging me towards [e] anyways.)"
-    p "I think we can tell [m], but no one else for now."
+    p "(Phải rồi... Mình không biết mọi người sẽ đón nhận tin này thế nào...)"
+    p "([m] chắc sẽ ổn thôi, cô ấy vẫn luôn đẩy mình về phía [e].)"
+    p "Anh nghĩ chúng ta có thể nói với [m], nhưng tạm thời không ai khác."
     show emn73 with d5
-    e "Right, [m] is pretty open minded about these things..."
-    e "She kept on pushing me to admit my feelings back in the day."
+    e "Đúng vậy, [m] khá cởi mở về những chuyện này..."
+    e "Cô ấy cứ thúc em thừa nhận cảm xúc của mình hồi đó."
     hide emn73 with d5
-    p "Why am I not suprised, she probably wanted this to happen..."
+    p "Sao anh không bất ngờ nhỉ, chắc cô ấy muốn chuyện này xảy ra..."
     scene emn71 with d5
-    e "You know how [m] is with guys, she probably wanted me to find myself a good guy and you're the only one she seems to approve of."
+    e "Anh biết [m] với con trai thế nào rồi, chắc cô ấy muốn em tìm cho mình một chàng trai tốt và anh là người duy nhất cô ấy có vẻ chấp nhận."
     show emn72 with d5
-    p "(Why me though? I never understood that.)"
+    p "(Nhưng tại sao lại là mình? Mình chưa bao giờ hiểu.)"
     show emn74 with d5
     " "
     show emn75 with d5
-    e "Thanks for tonight [p]. I'm pretty exhausted though after what we just did, I'm gonna go sleep."
+    e "Cảm ơn về tối nay [p]. Em khá mệt sau những gì vừa làm, em đi ngủ đây."
     show emn76 with d5
     p "Anh cũng vậy [e]."
     hide emn76 with d5
-    e "Goodnight [p]!"
+    e "Chúc ngủ ngon [p]!"
     show emn76 with d5
-    p "Goodnight [e]!"
+    p "Chúc ngủ ngon [e]!"
     stop music fadeout 2.0
     stop ambient fadeout 2.0
     jump ecamp2
@@ -316,12 +316,12 @@ label Mission_Failed_Boys:
     scene emn77 with fade
     e "..."
     show emn78 with d5
-    e "Thanks for today [p], but I'm getting tired."
-    e "I'll go to sleep."
+    e "Cảm ơn về hôm nay [p], nhưng em mệt rồi."
+    e "Em đi ngủ đây."
     hide emn78 with d5
-    p "Alright, I'll stay outside to watch the stars a bit more."
+    p "Được rồi, anh sẽ ở ngoài ngắm sao thêm chút."
     show emn78 with d5
-    p "Goodnight [e]."
+    p "Chúc ngủ ngon [e]."
     hide emn78 with d5
     e "Chúc ngủ ngon [p]."
     stop music fadeout 2.0
@@ -330,60 +330,60 @@ label Mission_Failed_Boys:
 
 label Efucked:
     scene emm3 with d5
-    e "I'm really glad we came here this weekend [p]."
+    e "Em rất mừng vì chúng ta đến đây cuối tuần này [p]."
     show emm4 with d5
-    p "Me too, although it didn't turn out how I expected."
+    p "Anh cũng vậy, dù mọi chuyện không diễn ra như anh mong đợi."
     show emm5 with d5
-    e "*Giggles* A wolf attack and you talking to animals... You're becoming a real life Disney Princess!"
+    e "*Khúc khích* Bị sói tấn công và anh nói chuyện với động vật... Anh đang trở thành Công chúa Disney ngoài đời thực!"
     show emm6 with d5
-    p "I also saved a fair maiden, that makes me more of a Disney prince if you ask me!"
+    p "Anh còn cứu một thiếu nữ xinh đẹp, điều đó khiến anh giống Hoàng tử Disney hơn nếu em hỏi!"
     hide emm6 with d5
-    e "That makes you my hero! And my little princess *Giggles*."
+    e "Điều đó khiến anh là anh hùng của em! Và công chúa nhỏ của em *Khúc khích*."
     show emm7 with d5
-    p "*Sigh* Anyways that's not the part I was talking about, I was talking more about last night."
+    p "*Thở dài* Dù sao đó không phải phần em muốn nói, em nói về đêm qua nhiều hơn."
     show emm8 with d5
-    e "Of course *Giggles*."
+    e "Tất nhiên *Khúc khích*."
     show emm9 with d5
-    e "I wasn't expecting it but I was really hoping you felt the same way."
-    e "So we're keeping this between you, me and [m] right?"
+    e "Em không mong đợi nhưng em thật sự hy vọng anh cũng cảm thấy như vậy."
+    e "Vậy chúng ta giữ bí mật giữa anh, em và [m] đúng không?"
     show emm10 with d5
-    p "Right, just like we said last night."
+    p "Đúng vậy, như chúng ta nói đêm qua."
     hide emm10 with d5
-    e "Good good, I just wanted to make sure."
+    e "Tốt tốt, em chỉ muốn chắc chắn."
     scene emm11 with d5
-    e "You know, if you and [m] have a thing going... You don't have to stop it for me."
+    e "Anh biết không, nếu anh và [m] có quan hệ... Anh không cần dừng vì em."
     show emm12 with d5
     p "Ý cậu là sao?"
     show emm13 with d5
-    e "I've kind of gotten used to sharing you with my sisters."
-    e "I don't know if I said this last night but as long as I can still have you, I'm ok with that!"
-    e "As long as no one steals you away from me, of course!"
+    e "Em đã quen với việc chia sẻ anh với các chị em của mình."
+    e "Em không biết đêm qua em có nói chưa nhưng miễn là em vẫn có anh, em ổn với điều đó!"
+    e "Tất nhiên, miễn là không ai cướp anh khỏi em!"
     show emm14 with d5
-    p "(Wow, I really wasn't expecting this from her...)"
-    p "You're sure you don't mind if I see other girls too?"
+    p "(Wow, mình thật sự không ngờ điều này từ cô ấy...)"
+    p "Em chắc là em không phiền nếu anh cũng gặp các cô gái khác chứ?"
     hide emm14 with d5
-    e "I'm sure, as long as you don't give me an STI, you can date whoever you want."
+    e "Em chắc chắn, miễn là anh không lây bệnh cho em, anh có thể hẹn hò với bất kỳ ai."
     show emm15 with d5
-    e "You could even date Mom for all I care, hahah! Everyone knows she needs a man in her life!"
+    e "Anh thậm chí có thể hẹn hò với Mẹ, em không quan tâm, hahah! Ai cũng biết bà ấy cần một người đàn ông trong đời!"
     scene emm14 with d5
-    p "You seriously wouldn't mind?"
+    p "Em thật sự không phiền chứ?"
     show emm15 with d5
-    e "I wouldn't! Dating mom would actually be a great idea now that I think about it!"
+    e "Em không phiền! Hẹn hò với mẹ thật ra là ý hay khi em nghĩ lại!"
     show emm16 with d5
-    e "You could be my daddy."
+    e "Anh có thể làm daddy của em."
     jump Camp_done
 
 
 label Enofuck:
     scene emm9 with dis
-    e "I'm really glad we came here this weekend [p]."
+    e "Em rất mừng vì chúng ta đến đây cuối tuần này [p]."
     show emm7 with d5
-    p "Me too, although it didn't turn out how I expected."
+    p "Anh cũng vậy, dù mọi chuyện không diễn ra như anh mong đợi."
     hide emm7 with d5
-    e "*Giggles* A wolf attack and you talking to animals... What are you, a Disney princess?"
+    e "*Khúc khích* Bị sói tấn công và anh nói chuyện với động vật... Anh là gì, công chúa Disney à?"
     show emm7 with d5
-    p "I also saved a fair maiden, that makes me more of a Disney prince if you ask me!"
+    p "Anh còn cứu một thiếu nữ xinh đẹp, điều đó khiến anh giống Hoàng tử Disney hơn nếu em hỏi!"
     hide emm7 with d5
-    e "Whatever helps you sleep at night, buddy."
+    e "Sao cũng được miễn anh ngủ ngon, bạn hiền."
     jump Camp_done
 # Decompiled by unrpyc: https://github.com/CensoredUsername/unrpyc

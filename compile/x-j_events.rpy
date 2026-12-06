@@ -902,7 +902,7 @@ label JessiePoliceTease:
     " "
     j "*Slurping*"
     p "Oh my god keep going!"
-    p "*Deep breaths*"
+    p "*Thở sâu*"
     p "(I'm gonna come, I have to warn her!)"
     p "[j], I'm about to-"
     p "Ahhhhh!" (multiple=2)

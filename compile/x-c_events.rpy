@@ -58,8 +58,8 @@ label speakWithChloe:
             c "Vậy hẹn gặp lại, tôi sẽ nhắn cậu để sắp xếp."
 
     show swchloe12 with d3
-    "Announcer" "Now begins the performance round!"
-    "Announcer" "Today, there will be 3 performances!"
+    "Announcer" "Bây giờ vòng biểu diễn bắt đầu!"
+    "Announcer" "Hôm nay, sẽ có 3 tiết mục biểu diễn!"
     show swchloe13 with d3
     p "Ôi không, sắp đến lượt mình rồi!"
     show swchloe14 with d3
@@ -370,12 +370,12 @@ label chloeHug:
             show chloebonfire56 with d3
             ""
             show chloebonfire57
-            "Kids" "Yaaay! They kissed! They kissed!"
+            "Kids" "Yaaay! Họ hôn nhau! Họ hôn nhau!"
             show chloebonfire61
             p "Khoan, gì cơ?" (multiple=2)
             c "*Giật mình*" (multiple=2)
             show chloebonfire58
-            "Grandfather" "Come on kids, don't ruin their moment!"
+            "Grandfather" "Nào các cháu, đừng phá hỏng khoảnh khắc của họ!"
             show chloebonfire54
             c "*Khúc khích*"
             c "Cảm ơn lần nữa về tối nay [p]."
@@ -392,12 +392,12 @@ label chloeHug:
 
             ""
             show chloebonfire59
-            "Kids" "Awww, they didn't kiss!"
+            "Kids" "Awww, họ không hôn!"
             show chloebonfire61
             p "Khoan, gì cơ?" (multiple=2)
             c "*Giật mình*" (multiple=2)
             show chloebonfire60
-            "Grandfather" "Come on kids, don't ruin their moment!"
+            "Grandfather" "Nào các cháu, đừng phá hỏng khoảnh khắc của họ!"
             show chloebonfire54
             c "*Khúc khích*"
             c "Cảm ơn lần nữa về tối nay [p]."
@@ -416,18 +416,18 @@ label chloeHug:
     show chloebonfire63
     ""
     show chloebonfire64
-    "Grandfather" "I'm sorry the kids interrupted you, but my oh my, that was beautiful!"
+    "Grandfather" "Ta xin lỗi vì bọn trẻ đã làm gián đoạn, nhưng ôi chao, thật đẹp!"
     show chloebonfire65 with d3
     p "*Cười lo lắng* Vậy chính xác ông đã nghe được bao nhiêu?"
     hide chloebonfire65 with d3
-    "Grandfather" "We got here when she started talking about the coffee pot, I'm saddened to hear about how she's been treated since then."
-    "Grandfather" "She seems like such a sweet girl, people can sure be cruel..."
-    "Grandfather" "You did an amazing job cheering her up though, I was not expecting her to leave this bonfire with a smile."
+    "Grandfather" "Chúng ta đến khi cô ấy bắt đầu kể về bình cà phê, ta buồn khi nghe cô ấy bị đối xử thế nào từ đó."
+    "Grandfather" "Cô ấy có vẻ là một cô gái ngọt ngào, con người thật có thể tàn nhẫn..."
+    "Grandfather" "Nhưng cậu đã làm rất tốt khi cổ vũ cô ấy, ta không ngờ cô ấy rời đống lửa với nụ cười."
     show chloebonfire65 with d3
     p "Cảm ơn, tôi chỉ nói từ trái tim. Tôi không chắc lời mình nói có đúng không nhưng ít nhất cảm thấy đúng khi nói."
     hide chloebonfire65 with d3
-    "Grandfather" "Don't you worry about that son, she knows exactly what you meant and I daresay she could feel the care in your words."
-    "Grandfather" "Anyway, I have to get back to the kids before one of them dives head first into the fire. Enjoy the rest of the festival!"
+    "Grandfather" "Đừng lo con trai, cô ấy hiểu chính xác ý cậu và ta dám nói cô ấy cảm nhận được sự quan tâm trong lời cậu."
+    "Grandfather" "Dù sao, ta phải quay lại với bọn trẻ trước khi một đứa lao đầu vào lửa. Tận hưởng phần còn lại của lễ hội nhé!"
     show chloebonfire65 with d3
     p "Cảm ơn! Ông cũng vậy!"
     jump festivalBackToGirls

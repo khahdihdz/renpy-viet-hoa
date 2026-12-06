@@ -1713,7 +1713,7 @@ label natWithRCMP:
     n "The only other similarities I could find seem to be that they both like Dungeons and Dragons. They seem to be playing the same \"Campaign\", I guess they call it?"
     n "That's just an assumption but I just don't get how that has anything to do with the murders."
     show nrcmp4
-    ma "*Grunt*"
+    ma "*Rên*"
     show nrcmp5 with d3
     to "You think so [ma]?"
     hide nrcmp5 with d3
@@ -1927,16 +1927,16 @@ label evermoreFestivalStart:
     p "Oh, that's just the principal."
     show coscont2
     play sound "audio/crowd1.mp3"
-    "Announcer" "[e], [j], [m], and [a] are our next contestants!"
+    "Announcer" "[e], [j], [m], và [a] là những thí sinh tiếp theo của chúng ta!"
     show coscont3
-    "Announcer" "Three newcomers alongside last year's day 3 performance winner!"
+    "Announcer" "Ba người mới cùng với người thắng ngày thứ 3 năm ngoái!"
     show coscont4 with d3
     "Crowd Murmuring" "THE [a] from last year?"
     "Crowd Murmuring" "Oh my!"
     "Crowd Murmuring" "I can't wait to see her costume this year!"
     p "Damn, [a] really is popular around here."
     hide coscont4 with d3
-    "Announcer" "Up first, is [e]!"
+    "Announcer" "Đầu tiên, là [e]!"
     show coscont5 with fade
     "Crowd Murmuring" "WOW!"
     "Crowd Murmuring" "She's beautiful!"
@@ -1949,7 +1949,7 @@ label evermoreFestivalStart:
     "Crowd Murmuring" "I think I'm in love!"
     p "(Good luck with that buddy.)"
     scene coscont3 with fade
-    "Announcer" "Next up, [j]!"
+    "Announcer" "Tiếp theo, [j]!"
     show coscont8 with fade
     p "(Wow, she's really in character!)"
     p "(I'll never understand how someone so shy can be so good in these situations.)"
@@ -1961,19 +1961,19 @@ label evermoreFestivalStart:
     "Crowd Murmuring" "I know, right!?"
     p "(What in the fuck was that?)"
     scene coscont3 with fade
-    "Announcer" "Outstanding! Nothing less from our reigning champ's friends of course!"
-    "Announcer" "Next up, [m]!"
+    "Announcer" "Xuất sắc! Tất nhiên chẳng kém gì bạn bè của nhà vô địch của chúng ta!"
+    "Announcer" "Tiếp theo, [m]!"
     scene coscont11 with fade
-    "Crowd" "Holy fuck! Look at those jugs!"
-    "Crowd" "They're perfect!"
+    "Crowd" "Chết tiệt! Nhìn bộ ngực đó kìa!"
+    "Crowd" "Chúng hoàn hảo!"
     p "(Jesus Christ! They're already talking about them!?)"
     show coscont12
-    "Crowd" "Mommy!"
+    "Crowd" "Má ơi!"
     p "(She JUST walked on stage and they're already drooling over her.)"
     p "(Saying it out loud too, do they have no shame?)"
     show coscont13
-    "Crowd" "Step on me!"
-    "Crowd" "Beat the living shit out of me!"
+    "Crowd" "Dẫm lên tôi đi!"
+    "Crowd" "Đánh tôi tơi tả đi!"
     p "(...)"
     p "(I can't blame them I guess, kinky bastards...)"
     show coscont14
@@ -1983,26 +1983,26 @@ label evermoreFestivalStart:
     p "*Sighs*"
     p "(I'll just tune them out.)"
     scene coscont3 with fade
-    "Announcer" "Strange response from the crowd... But it seems they really loved her!"
-    "Announcer" "Now, the one and only, [a]!"
+    "Announcer" "Phản ứng lạ từ đám đông... Nhưng có vẻ họ thật sự yêu cô ấy!"
+    "Announcer" "Bây giờ, người duy nhất, [a]!"
     scene coscont15 with fade
     play sound "audio/crowd1.mp3"
     "*The crowd roars*"
     p "(The crowd's reaction is insane!)"
     show coscont16 with d7
-    "Announcer" "A fan favourite I see!"
-    "Announcer" "Just watch her go!"
+    "Announcer" "Một gương mặt được yêu thích!"
+    "Announcer" "Cứ xem cô ấy thể hiện!"
     show coscont17 with d7
-    "Crowd" "I wish she was performing! Her performance was a work of art last year!"
+    "Crowd" "Ước gì cô ấy biểu diễn! Màn trình diễn của cô ấy năm ngoái là một tác phẩm nghệ thuật!"
     p "(The worker really wasn't kidding about that performance.)"
     show coscont18 with d7
-    "Announcer" "All good things must end, that was truly a spectacular group!"
+    "Announcer" "Mọi điều tốt đẹp rồi cũng kết thúc, đó thật sự là một nhóm xuất sắc!"
     scene coscont3 with fade
-    "Announcer" "Thankfully, our next performer is another newcomer from out of town, and his outfit is absolutely badass!"
-    "Announcer" "Get ready for... Uhh, Draxus?"
-    "Crowd" "Dra-what now?"
+    "Announcer" "May mắn thay, người biểu diễn tiếp theo là một người mới đến từ nơi khác, và trang phục của cậu ta cực ngầu!"
+    "Announcer" "Chuẩn bị cho... Uhh, Draxus?"
+    "Crowd" "Dra-gì cơ?"
     show coscont19 with fade
-    "Crowd" "Nevermind his name bro, look at that dude!"
+    "Crowd" "Kệ tên cậu ta đi anh em, nhìn gã đó kìa!"
     p "(Holy shit!)"
     show coscont20
     p "(He must be like 7 feet tall!)"
@@ -2012,7 +2012,7 @@ label evermoreFestivalStart:
     p "(Massive.)"
     p "(Thick.)"
     p "(Heavy, and far too rough.)"
-    "Crowd" "Dude! That's a heap of raw iron!"
+    "Crowd" "Trời! Đó là một đống sắt thô!"
     p "(The girls are coming back, I better congratulate them.)"
     scene coscont22 with fade
     j "How did we do [p]?"
@@ -2121,8 +2121,8 @@ label evermoreFestivalStart:
             p "(Nah, she's probably still pissed at me anyways.)"
 
     show coscont3
-    "Announcer" "Now begins the performance round!"
-    "Announcer" "For today, there will be 3 performances!"
+    "Announcer" "Bây giờ vòng biểu diễn bắt đầu!"
+    "Announcer" "Hôm nay, sẽ có 3 tiết mục biểu diễn!"
     p "(Oh crap, it's my turn soon!)"
     p "(I still don't know what to do either...)"
 
@@ -2133,7 +2133,7 @@ label performance:
     p "(I've never tested them out much so this will be risky, but the Six Flags VIP Platinum pass awaits!)"
     p "(Nothing ventured, nothing gained as they say.)"
     play sound "audio/crowd1.mp3"
-    "Announcer" "Our first performer, is the Red Ranger!"
+    "Announcer" "Người biểu diễn đầu tiên, là Red Ranger!"
     show perform2
     p "(Thank god he didn't say my name.)"
     show perform3
@@ -2199,7 +2199,7 @@ label performance:
             show perform20
             p "Stop start stop start"
             show perform21
-            "Crowd" "*Cheers intensify*"
+            "Crowd" "*Tiếng cổ vũ lớn dần*"
             show perform22
             p "Stop start stop start"
             p "(I think it's working!)"
@@ -2234,16 +2234,16 @@ label performance:
 
     stop music
     play sound "audio/fireWhoosh.mp3"
-    "Crowd" "*Shocked in silence*"
+    "Crowd" "*Im lặng vì sốc*"
     show perform3 with fade
     p "..."
     p "(Was it that bad?)"
     play sound "audio/crowd2.mp3"
     play music "audio/songs/madeForYouPhonk.mp3"  
-    "Crowd" "*Erupts in cheers*"
-    "Crowd" "That was incredible!"
-    "Crowd" "Again!"
-    "Crowd" "How did he do that!"
+    "Crowd" "*Bùng nổ tiếng cổ vũ*"
+    "Crowd" "Thật phi thường!"
+    "Crowd" "Lần nữa!"
+    "Crowd" "Sao cậu ta làm được vậy!"
     p "(Looks like I at least did decent.)"
     scene perform30 with fade
     cam "Don't worry, this is the first time I've seen him be so reckless with his powers."
@@ -2256,14 +2256,14 @@ label performance:
 
 
     scene perform3
-    "Crowd" "Amazing!"
+    "Crowd" "Tuyệt vời!"
     p "Heh."
     p "They love me."
     show coscont3
-    "Announcer" "What a performance! Needless to say, that will be hard to top!"
-    "Announcer" "The special effects team have truly outdone themselves this year!"
-    "Announcer" "Everyone give it up for the special effects team!"
-    "Crowd" "*Cheering*"
+    "Announcer" "Một màn biểu diễn tuyệt vời! Khỏi phải nói, khó mà vượt qua!"
+    "Announcer" "Đội hiệu ứng đặc biệt đã thật sự vượt qua chính mình năm nay!"
+    "Announcer" "Hãy vỗ tay cho đội hiệu ứng đặc biệt!"
+    "Crowd" "*Cổ vũ*"
     show perform4
     "FX Technician" "*Uncomfortable laugh* (What the fuck just happened?)"
     scene perform32 with fade
@@ -3272,7 +3272,7 @@ label runningAwayFromMonsters:
     show redforest15 with hpunch
     p "Mom!"
     show redforest16
-    ma "*Grunt*"
+    ma "*Rên*"
     scene redforest17 with dis
     show redforest18 with hpunch
     show redforest19 with flash

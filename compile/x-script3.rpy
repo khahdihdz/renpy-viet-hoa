@@ -1100,7 +1100,7 @@ label Chloe_Flashback:
     scene expression ("dagonsum.webp")
     with flash
     play ambient "audio/strongWind.mp3" fadeout 2.0
-    c "Mommy!"
+    c "Má ơi!"
     show expression ("dagonsum1.webp")
     with dissolve
     "Eric" "Is there any way to stop this?!"
@@ -2696,7 +2696,7 @@ label Camp_morning:
     show camp93 with d5
     p "Walton really has been amazing so far..."
     show camp94 with d5
-    e "It really has."
+    e "Thật sự là vậy."
     e "..."
     if Emily_path:
         scene camp95 with d5

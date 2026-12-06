@@ -507,7 +507,7 @@ label agarthaLodgings:
     p "(I wonder what else they have to tell me, I still don't know exactly what I am...)"
     play sound "audio/bedsheet.mp3"
     show agarthalodgings19 with d3
-    bella "Goodnight [p]!"
+    bella "Chúc ngủ ngon [p]!"
     show agarthalodgings20 with d3
     p "Goodnight [bella]."
     stop music fadeout 1.0

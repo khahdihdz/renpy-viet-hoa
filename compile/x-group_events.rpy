@@ -431,7 +431,7 @@ label dominatingMarianne:
     mari "Cum inside me master!"
     mari "Use me!"
     mari "Make me your little cumslut..."
-    p "Fuck!"
+    p "Chết tiệt!"
     p "(I won't last much longer with her talking like that!)"
     p "(This is the first time I've seen her be so enthusiastic.)"
     mari "Breed me master!"
