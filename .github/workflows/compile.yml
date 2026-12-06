@@ -23,12 +23,10 @@ jobs:
           tar xjf /tmp/renpy-sdk.tar.bz2 -C /tmp/sdk
           echo "SDK contents:"; ls /tmp/sdk
 
-      - name: Setup minimal project
+      - name: Setup project
         run: |
           mkdir -p /tmp/project/game
           cp compile/*.rpy /tmp/project/game/
-          printf 'define config.name = "compiletest"\n' > /tmp/project/game/options.rpy
-          printf 'label start:\n    return\n' > /tmp/project/game/script.rpy
           echo "Project files:"; ls -la /tmp/project/game/
 
       - name: Compile .rpy to .rpyc
