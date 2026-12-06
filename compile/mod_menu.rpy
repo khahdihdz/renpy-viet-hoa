@@ -114,7 +114,6 @@ screen mod_menu():
         hbox:
             xfill True
             spacing 8
-            padding (12, 10)
             textbutton "MAX TÌNH CẢM":
                 action Function(mod_max_love)
                 background "#1c2430"
@@ -136,9 +135,6 @@ screen mod_menu():
             ysize 400
             has vbox
             spacing 10
-            left_padding 14
-            right_padding 14
-            top_padding 6
 
             text "ĐIỂM TÌNH CẢM" size 15 bold True color "#00d1a0"
             grid 2 6:
