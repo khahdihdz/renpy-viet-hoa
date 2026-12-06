@@ -1764,6 +1764,750 @@ translate vietnamese strings:
     old "In fact, aside from the aging, he looked normal everywhere but his eyes."
     new "Thật ra, ngoài việc già đi, ông ấy trông bình thường ở mọi nơi trừ đôi mắt."
 
+    old "They looked empty, scared, broken, and angry."
+    new "Đôi mắt ông trông trống rỗng, sợ hãi, tan vỡ và giận dữ."
+
+    old "He immediately became abusive, it started with yelling at me at the slightest misstep but it only got worse from there."
+    new "Ông ta ngay lập tức trở nên bạo hành, bắt đầu bằng việc quát tôi khi chỉ sai một li, nhưng từ đó chỉ tệ hơn."
+
+    old "I lived with him for 4 more years after that."
+    new "Tôi sống với ông ta thêm 4 năm sau đó."
+
+    old "4 years of abuse ranging from belittling me, publicly shaming me, and frequent beatings."
+    new "4 năm bị bạo hành từ hạ thấp tôi, làm nhục tôi trước công chúng, và đánh đập thường xuyên."
+
+    old "He even broke my leg once and refused to take me to the hospital."
+    new "Ông ta thậm chí từng làm gãy chân tôi và từ chối đưa tôi đến bệnh viện."
+
+    old "I was lucky it was just a hairline fracture, it was able to mostly heal on its own but because of it, I can't play sports anymore."
+    new "May là chỉ bị rạn nhẹ, nó có thể tự lành phần lớn nhưng vì vậy, tôi không thể chơi thể thao nữa."
+
+    old "Sports were my only escape from my shitty home life. They were the only fun I had as a kid and they were taken away from me."
+    new "Thể thao là lối thoát duy nhất của tôi khỏi cuộc sống gia đình tồi tệ. Đó là niềm vui duy nhất tôi có khi còn nhỏ và chúng đã bị tước mất."
+
+    old "I'm sorry to hear that [c]..."
+    new "Tôi rất tiếc khi nghe điều đó [c]..."
+
+    old "Don't worry about it, I just read now instead."
+    new "Đừng bận tâm, giờ tôi chỉ đọc sách thay vào đó."
+
+    old "Were you ever curious what really happened to my dad? Did I actually kill him like everyone says?"
+    new "Cậu có bao giờ tò mò chuyện gì thực sự đã xảy ra với bố tôi không? Tôi có thực sự giết ông ấy như mọi người nói không?"
+
+    old "I am curious about it but I never believed you actually killed him."
+    new "Tôi có tò mò nhưng tôi chưa bao giờ tin cậu thực sự giết ông ấy."
+
+    old "You're wrong."
+    new "Cậu sai rồi."
+
+    old "I did it..."
+    new "Tôi đã làm..."
+
+    old "I- I'm sure you must have had a good reason, especially after everything you've told me."
+    new "T- Tôi chắc chắn cậu phải có lý do chính đáng, đặc biệt sau tất cả những gì cậu đã kể."
+
+    old "*Sniffles* Is there ever a good reason to kill your own father?"
+    new "*Sụt sịt* Có bao giờ có lý do chính đáng để giết chính cha mình không?"
+
+    old "It's been over a decade and I still don't know if what I did was justified or if there was another way out of the situation."
+    new "Đã hơn một thập kỷ và tôi vẫn không biết việc mình làm có chính đáng không hay có lối thoát nào khác khỏi tình cảnh đó."
+
+    old "People have called me a monster for years because of what I did. Maybe they're the cause of my doubts, but I was just a kid. I saw no other way out."
+    new "Mọi người gọi tôi là quái vật suốt nhiều năm vì điều tôi đã làm. Có lẽ họ là nguyên nhân khiến tôi nghi ngờ, nhưng tôi chỉ là một đứa trẻ. Tôi không thấy lối thoát nào khác."
+
+    old "It happened a few months after my leg had healed and I could walk again."
+    new "Chuyện xảy ra vài tháng sau khi chân tôi lành và tôi có thể đi lại."
+
+    old "My balance was still a little off because I never got proper rehabilitation and my dad told me to grab the glass coffee pot off the counter."
+    new "Khả năng giữ thăng bằng của tôi vẫn hơi kém vì không được phục hồi chức năng đúng cách và bố tôi bảo tôi lấy bình cà phê thủy tinh trên quầy."
+
+    old "As I was walking over, I tripped and spilled the steaming hot coffee all over myself, shattering the coffee pot in the process."
+    new "Khi tôi bước tới, tôi vấp ngã và làm đổ cà phê nóng hổi lên người, làm vỡ bình cà phê."
+
+    old "I started to cry. I was only 7 at the time and I was in pain."
+    new "Tôi bắt đầu khóc. Lúc đó tôi mới 7 tuổi và rất đau đớn."
+
+    old "I still held out hope that my dad could return to the way he once was."
+    new "Tôi vẫn nuôi hy vọng bố tôi có thể trở lại như xưa."
+
+    old "Th... *Voice Quivering* That last shred of hope disappeared when he yelled at me and started swinging."
+    new "Th... *Giọng run run* Chút hy vọng cuối cùng đó biến mất khi ông ta quát tôi và bắt đầu vung tay đánh."
+
+    old "Most of it was a blur, I just remember him saying I was useless while he hit me."
+    new "Phần lớn là mờ nhạt, tôi chỉ nhớ ông ta nói tôi vô dụng trong khi đánh tôi."
+
+    old "(This is insane, is it normally this bad when someone has their soul drained? [mf] is nothing compared to this...)"
+    new "(Thật điên rồ, bình thường bị rút cạn linh hồn có tệ vậy không? [mf] chẳng là gì so với chuyện này...)"
+
+    old "He stopped and started trying to walk to the kitchen table, but he slipped on the coffee and slammed the back of his head against the kitchen counter."
+    new "Ông ta dừng lại và cố đi đến bàn bếp, nhưng trượt chân trên vũng cà phê và đập gáy vào quầy bếp."
+
+    old "He wasn't moving anymore, I think he was still breathing and that caused me to panic."
+    new "Ông ta không cử động nữa, tôi nghĩ ông ta vẫn còn thở và điều đó khiến tôi hoảng loạn."
+
+    old "I think it was at that moment I decided I had to kill him."
+    new "Tôi nghĩ chính lúc đó tôi quyết định phải giết ông ta."
+
+    old "One of my eyes was swollen shut so I couldn't see much but I noticed something on the kitchen table, the same direction he was heading."
+    new "Một bên mắt tôi sưng không mở được nên tôi không nhìn rõ nhưng tôi thấy gì đó trên bàn bếp, cùng hướng ông ta đang đi."
+
+    old "His gun was there, he had a small pistol that he used to keep in the house to protect us from intruders."
+    new "Khẩu súng của ông ta ở đó, ông ta có một khẩu súng ngắn nhỏ thường để trong nhà để bảo vệ chúng tôi khỏi kẻ đột nhập."
+
+    old "He used to keep it unloaded in a safe with safety on but in his current mental state, he clearly didn't care anymore."
+    new "Ông ta thường để nó không nạp đạn trong két có khóa an toàn nhưng với tình trạng tinh thần hiện tại, ông ta rõ ràng không còn quan tâm nữa."
+
+    old "I still remember how heavy it was when I grabbed it. I walked over to him, put it against his head and pulled the trigger."
+    new "Tôi vẫn nhớ nó nặng thế nào khi tôi nắm lấy. Tôi bước tới, đặt nó vào đầu ông ta và bóp cò."
+
+    old "*Voice shaking* It flew out of my hands from the recoil, but the bullet hit."
+    new "*Giọng run run* Nó văng khỏi tay tôi do độ giật, nhưng viên đạn đã trúng."
+
+    old "I don't remember what happened next, but from what I heard, the neighbors heard the shot and contacted the police."
+    new "Tôi không nhớ chuyện gì xảy ra tiếp theo, nhưng theo những gì tôi nghe, hàng xóm nghe tiếng súng và gọi cảnh sát."
+
+    old "They found me on my knees staring at his body, I was completely unresponsive."
+    new "Họ thấy tôi quỳ gối nhìn chằm chằm vào thi thể ông ta, tôi hoàn toàn không phản ứng."
+
+    old "(She's been carrying this around with her for so long, never able to talk to anyone about it...)"
+    new "(Cô ấy đã mang theo chuyện này quá lâu, không bao giờ có thể nói với ai về nó...)"
+
+    old "I'm so sorry [c]. Thank you for telling me though, I can only imagine how hard it was to tell the story again."
+    new "Tôi rất tiếc [c]. Cảm ơn cậu đã kể, tôi chỉ có thể tưởng tượng việc kể lại câu chuyện khó khăn thế nào."
+
+    old "*Voice heavily quivering* I- It's ok, i- it's the first time I've told anyone the story again since I was a kid."
+    new "*Giọng run rẩy nặng* T- Không sao, đ- đây là lần đầu tôi kể lại câu chuyện cho ai kể từ khi còn nhỏ."
+
+    old "(She's clearly in so much pain, it's not healthy for her to keep it in like this...)"
+    new "(Cô ấy rõ ràng đang rất đau khổ, kìm nén như vậy không tốt cho cô ấy...)"
+
+    old "(There must be something I can do to help her.)"
+    new "(Chắc chắn phải có điều gì mình có thể làm để giúp cô ấy.)"
+
+    old "(This might be a long shot, but I need to try.)"
+    new "(Có thể là mong manh, nhưng mình cần thử.)"
+
+    old "It's alright [c], you don't have to hold it in."
+    new "Không sao đâu [c], cậu không cần kìm nén."
+
+    old "You haven't had anyone to talk to for so long now, you can't keep it all bottled up inside."
+    new "Cậu đã không có ai để tâm sự quá lâu rồi, cậu không thể giữ tất cả dồn nén trong lòng mãi."
+
+    old "If I had never been adopted by my current family, I'd probably be in your shoes right now."
+    new "Nếu tôi không được gia đình hiện tại nhận nuôi, có lẽ giờ tôi cũng như cậu."
+
+    old "They helped me deal with my emotions. They taught me to let them out."
+    new "Họ giúp tôi đối mặt với cảm xúc. Họ dạy tôi bộc lộ chúng ra."
+
+    old "I know we haven't known each other for too long, but even if that's the case, I'm probably one of the few people who understand how you feel, at least in part."
+    new "Tôi biết chúng ta chưa quen nhau lâu, nhưng dù vậy, tôi có lẽ là một trong số ít người hiểu cảm giác của cậu, ít nhất một phần."
+
+    old "Don't keep it in anymore."
+    new "Đừng kìm nén nữa."
+
+    old "You can let it out."
+    new "Cậu có thể bộc lộ ra."
+
+    old "*Bursts out crying*"
+    new "*Òa khóc*"
+
+    old "I- I'm just so tired of this life."
+    new "T- Tôi chỉ quá mệt mỏi với cuộc sống này."
+
+    old "I was just a kid, he beat me so many times I just didn't know what I could do anymore!"
+    new "Tôi chỉ là một đứa trẻ, ông ta đánh tôi quá nhiều lần đến mức tôi không biết mình có thể làm gì nữa!"
+
+    old "I was scared for my life! If he hadn't slipped that night, who knows if that would have been the night he finally killed me."
+    new "Tôi sợ cho tính mạng mình! Nếu đêm đó ông ta không trượt chân, ai biết đó có phải là đêm ông ta cuối cùng giết tôi không."
+
+    old "Part of me thinks that would have been better..."
+    new "Một phần trong tôi nghĩ vậy có lẽ còn tốt hơn..."
+
+    old "Everywhere I go in this shitty town, everyone looks at me with either fear, unease, or disgust!"
+    new "Bất cứ nơi nào tôi đến trong cái thị trấn tồi tệ này, mọi người nhìn tôi với ánh mắt sợ hãi, bất an hoặc ghê tởm!"
+
+    old "So many people steer clear of me as soon as they hear the rumours."
+    new "Rất nhiều người tránh xa tôi ngay khi nghe tin đồn."
+
+    old "Even if I were to leave Walton, it feels like wherever I go on the face of this earth, something bad will follow."
+    new "Dù tôi có rời Walton, có cảm giác như bất cứ nơi nào tôi đến trên mặt đất này, điều tồi tệ sẽ theo sau."
+
+    old "You and [t] are the only people who don't avoid me after having heard the rumours."
+    new "Cậu và [t] là những người duy nhất không né tránh tôi sau khi nghe tin đồn."
+
+    old "The only reason I'm still here is because I want to make my mom proud if she's watching from the afterlife somehow, but look at me, I'm a mess..."
+    new "Lý do duy nhất tôi vẫn ở đây là vì tôi muốn khiến mẹ tự hào nếu bà đang dõi theo từ thế giới bên kia, nhưng nhìn tôi đi, tôi là một mớ hỗn độn..."
+
+    old "I hear you, don't feel guilty about the choice you made that night, you made the right call."
+    new "Tôi hiểu cậu, đừng cảm thấy tội lỗi về lựa chọn đêm đó, cậu đã làm đúng."
+
+    old "Even if a part of you thinks it would have been better off if he was the one who had pulled the trigger that night, just try to remember that I'm happy you're still alive."
+    new "Dù một phần trong cậu nghĩ sẽ tốt hơn nếu đêm đó người bóp cò là ông ta, hãy nhớ rằng tôi mừng vì cậu vẫn còn sống."
+
+    old "I doubt I'm the only one, I'm sure [t] agrees."
+    new "Tôi không nghĩ chỉ mình tôi, chắc chắn [t] cũng đồng ý."
+
+    old "There are plenty of people who would be willing to accept you, I just don't think you've had the opportunity to meet them yet."
+    new "Có rất nhiều người sẵn sàng chấp nhận cậu, tôi chỉ nghĩ cậu chưa có cơ hội gặp họ."
+
+    old "(I seriously doubt I'll be able to solve her emotional trauma tonight.)"
+    new "(Mình thực sự nghi ngờ có thể giải quyết tổn thương tinh thần của cô ấy trong tối nay.)"
+
+    old "(If I can at least make her feel heard for once and maybe give her the slightest hope, then I think that could do her some good.)"
+    new "(Nếu mình ít nhất có thể khiến cô ấy cảm thấy được lắng nghe một lần và cho cô ấy chút hy vọng nhỏ nhoi, thì mình nghĩ điều đó có thể tốt cho cô ấy.)"
+
+    old "Why would anyone want to talk to me?"
+    new "Tại sao ai lại muốn nói chuyện với tôi?"
+
+    old "Just look at me, I'm gloomy, I'm ugly, and I have a shitty attitude whenever someone new tries to talk to me."
+    new "Cứ nhìn tôi đi, tôi u ám, xấu xí, và có thái độ tệ hại mỗi khi có người mới cố nói chuyện với tôi."
+
+    old "[c], in the 3 things you just listed, 2 of them can change and 1 of them is completely untrue."
+    new "[c], trong 3 điều cậu vừa liệt kê, 2 điều có thể thay đổi và 1 điều hoàn toàn không đúng."
+
+    old "What do you mean?"
+    new "Ý cậu là sao?"
+
+    old "You said you're gloomy and have a bad attitude when getting to know someone new. Those are 2 things that you can change."
+    new "Cậu nói cậu u ám và có thái độ tệ khi làm quen người mới. Đó là 2 điều cậu có thể thay đổi."
+
+    old "It's understandable for you to be like that when you've had so many traumatic things happen to you, but it doesn't have to stay this way."
+    new "Cậu như vậy là dễ hiểu khi đã trải qua quá nhiều chuyện đau thương, nhưng không nhất thiết phải mãi như vậy."
+
+    old "The only reason you're like that is because you learned to be distrustful of others to the point that there's no use in getting to know or talking to them."
+    new "Lý do duy nhất cậu như vậy là vì cậu học cách không tin người khác đến mức chẳng ích gì khi làm quen hay nói chuyện với họ."
+
+    old "I could introduce you to people I'm close to and you'll see that you don't have to be so distrustful of others."
+    new "Tôi có thể giới thiệu cậu với những người tôi thân thiết và cậu sẽ thấy không cần quá nghi ngờ người khác."
+
+    old "You won't change things you dislike about yourself in the blink of an eye but that's ok, you don't have to change so fast to still be making progress."
+    new "Cậu sẽ không thay đổi những điều cậu không thích về bản thân trong chớp mắt nhưng không sao, cậu không cần thay đổi quá nhanh để vẫn đang tiến bộ."
+
+    old "Opening up to me like you did was a good first step in the process!"
+    new "Mở lòng với tôi như cậu đã làm là bước đầu tốt trong quá trình đó!"
+
+    old "You think so..?"
+    new "Cậu nghĩ vậy sao..?"
+
+    old "Of course."
+    new "Tất nhiên."
+
+    old "Even if you don't change those things, I still think you're a great person."
+    new "Dù cậu không thay đổi những điều đó, tôi vẫn nghĩ cậu là người tuyệt vời."
+
+    old "Secondly, you are not ugly at all."
+    new "Thứ hai, cậu không hề xấu xí."
+
+    old "Maybe you think so because people around you have crippled your self-esteem, but you're a beautiful girl!"
+    new "Có lẽ cậu nghĩ vậy vì những người xung quanh đã làm hỏng lòng tự trọng của cậu, nhưng cậu là một cô gái xinh đẹp!"
+
+    old "The first thought I had about you when I saw you and we hadn't talked yet was that I found you cute."
+    new "Ý nghĩ đầu tiên của tôi về cậu khi tôi thấy cậu và chúng ta chưa nói chuyện là tôi thấy cậu dễ thương."
+
+    old "You're not just saying that to make me feel better are you?"
+    new "Cậu không phải chỉ nói vậy để tôi cảm thấy tốt hơn chứ?"
+
+    old "Look me in the eyes [c]."
+    new "Nhìn vào mắt tôi [c]."
+
+    old "(I wish she didn't think so badly of herself, she's gorgeous! Her eyes are even making my heart flutter.)"
+    new "(Ước gì cô ấy không nghĩ tệ về bản thân, cô ấy tuyệt đẹp! Đôi mắt cô ấy còn làm tim mình rung động.)"
+
+    old "You are beautiful [c], you have beautiful eyes, a cute style, a beautiful face and the list goes on."
+    new "Cậu xinh đẹp [c], cậu có đôi mắt đẹp, phong cách dễ thương, khuôn mặt xinh và còn nhiều nữa."
+
+    old "I'm speaking from my heart, be confident in yourself and you'll see the effect you have on people."
+    new "Tôi nói từ trái tim, hãy tự tin vào bản thân và cậu sẽ thấy ảnh hưởng của cậu lên mọi người."
+
+    old "Thank you [p], I'm really glad I met you."
+    new "Cảm ơn [p], tôi thực sự mừng vì đã gặp cậu."
+
+    old "I thought I would have to go home feeling like complete shit after telling you all this."
+    new "Tôi cứ tưởng mình sẽ về nhà với cảm giác tệ hại sau khi kể cho cậu tất cả."
+
+    old "I wasn't even planning on telling you what happened after the memory you saw, but there's just something about you..."
+    new "Tôi thậm chí không định kể cho cậu chuyện sau ký ức cậu thấy, nhưng có điều gì đó ở cậu..."
+
+    old "Wait what?"
+    new "Khoan, gì cơ?"
+
+    old "*Startled*"
+    new "*Giật mình*"
+
+    old "Thanks again for tonight [p]."
+    new "Cảm ơn lần nữa về tối nay [p]."
+
+    old "I'm gonna get going, I've had my fill of crowds for the day."
+    new "Tôi phải đi đây, tôi đã ngán đám đông cả ngày rồi."
+
+    old "But before I go... Do you... think we could hang out together sometime?"
+    new "Nhưng trước khi đi... Cậu... có nghĩ thỉnh thoảng chúng ta có thể đi chơi cùng nhau không?"
+
+    old "Definitely! We can give this another try on another day if you want, uninterrupted this time."
+    new "Chắc chắn! Chúng ta có thể thử lại vào hôm khác nếu cậu muốn, lần này không bị gián đoạn."
+
+    old "I'd like that."
+    new "Tôi cũng muốn vậy."
+
+    old "Definitely!"
+    new "Chắc chắn!"
+
+    old "I'm glad to hear it."
+    new "Tôi mừng khi nghe vậy."
+
+    old "Soooo, see you around?"
+    new "Vậy đó, hẹn gặp lại nhé?"
+
+    old "See you around!"
+    new "Hẹn gặp lại!"
+
+    old "*Nervous laughter* So how much did you hear exactly?"
+    new "*Cười lo lắng* Vậy chính xác ông đã nghe được bao nhiêu?"
+
+    old "Thank you, I just spoke from the heart. I wasn't sure if what I was saying was coming out right but it at least felt right to say."
+    new "Cảm ơn, tôi chỉ nói từ trái tim. Tôi không chắc lời mình nói có đúng không nhưng ít nhất cảm thấy đúng khi nói."
+
+    old "Thanks! You too!"
+    new "Cảm ơn! Ông cũng vậy!"
+
+    old "I'm sorry [p] but I have to go, I need some time alone."
+    new "Xin lỗi [p] nhưng tôi phải đi, tôi cần ở một mình."
+
+    old "See you around."
+    new "Hẹn gặp lại."
+
+    old "(I feel bad, there must have been something I could have done to cheer her up..."
+    new "(Mình cảm thấy tệ, chắc chắn phải có điều gì mình có thể làm để cổ vũ cô ấy...)"
+
+    old "(I feel bad, there's nothing more I could ahve done for her though. If we were closer then maybe it could have ended differently...)"
+    new "(Mình cảm thấy tệ, nhưng mình không thể làm gì hơn cho cô ấy. Nếu chúng mình thân hơn thì có lẽ kết thúc đã khác...)"
+
+    old "Let me show you then."
+    new "Vậy để tôi cho cậu xem."
+
+    old "Wait, you're uhh, undressing?"
+    new "Khoan, cậu đang, ờ, cởi đồ à?"
+
+    old "Yes, I don't really mind it, it's nothing you haven't seen before anyways."
+    new "Ừ, tôi không bận tâm lắm, dù sao cũng chẳng có gì cậu chưa thấy."
+
+    old "That was a long time ago..."
+    new "Chuyện đó lâu rồi..."
+
+    old "Same tits, different size."
+    new "Vẫn ngực đó, chỉ khác kích cỡ."
+
+    old "I guess."
+    new "Chắc vậy."
+
+    old "(This isn't how I thought the meeting would go.)"
+    new "(Đây không phải cách mình nghĩ buổi gặp sẽ diễn ra.)"
+
+    old "(But I can't deny she looks incredible!)"
+    new "(Nhưng mình không thể phủ nhận cô ấy trông tuyệt vời!)"
+
+    old "I see I've left you speechless."
+    new "Tôi thấy tôi đã khiến cậu không nói nên lời."
+
+    old "You're beautiful [cam]..."
+    new "Cậu xinh đẹp [cam]..."
+
+    old "And to think you used to be so innocent."
+    new "Và nghĩ rằng cậu từng rất ngây thơ."
+
+    old "Looks like I'm having an effect on you."
+    new "Có vẻ tôi đang có tác động lên cậu."
+
+    old "A really... Big... Effect..."
+    new "Một tác động... Rất... Lớn..."
+
+    old "Can I see it?"
+    new "Tôi xem được không?"
+
+    old "(I don't even know what to think at this point...)"
+    new "(Lúc này mình còn không biết nghĩ gì...)"
+
+    old "(If I play my cards right I might get to see more.)"
+    new "(Nếu mình khéo thì có thể thấy được nhiều hơn.)"
+
+    old "I'll show you if you show me."
+    new "Tôi cho cậu xem nếu cậu cho tôi xem."
+
+    old "What are we 10?"
+    new "Chúng ta 10 tuổi à?"
+
+    old "No, but it's good to know how badly you want to see it."
+    new "Không, nhưng tốt khi biết cậu muốn xem đến mức nào."
+
+    old "Just show me."
+    new "Cứ cho xem đi."
+
+    old "Fine."
+    new "Được rồi."
+
+    old "*Speechless and in awe*"
+    new "*Không nói nên lời và kinh ngạc*"
+
+    old "Follow me."
+    new "Theo tôi."
+
+    old "Wha-"
+    new "Gì-"
+
+    old "*Pushes you*"
+    new "*Đẩy cậu*"
+
+    old "(Damn she's strong!)"
+    new "(Chết tiệt cô ấy khỏe thật!)"
+
+    old "What are you-?"
+    new "Cậu đang-?"
+
+    old "(What's gotten into her?)"
+    new "(Cái gì đã xâm chiếm cô ấy vậy?)"
+
+    old "(Fuck this feels great though!)"
+    new "(Nhưng chết tiệt cảm giác này tuyệt thật!)"
+
+    old "Fuck my throat [p]."
+    new "Làm mạnh vào họng em đi [p]."
+
+    old "Are you su-"
+    new "Anh chắc-"
+
+    old "Oh fuck!"
+    new "Ôi chết tiệt!"
+
+    old "I won't last much longer!"
+    new "Em không trụ được lâu nữa đâu!"
+
+    old "I'm cumming!"
+    new "Em ra đây!"
+
+    old "*Gulp*"
+    new "*Ừng ực*"
+
+    old "That was incredible! What's gotten into you?"
+    new "Tuyệt vời! Cái gì đã xâm chiếm em vậy?"
+
+    old "Sometimes I get a little too horny and lose control. Although normally it's with my toys..."
+    new "Đôi khi em quá hưng phấn và mất kiểm soát. Dù bình thường là với đồ chơi của em..."
+
+    old "And well you're [p], I've been wanting to do this with you for so long and meeting you again has been really fun"
+    new "Và anh là [p], em đã muốn làm chuyện này với anh rất lâu và được gặp lại anh thật vui."
+
+    old "I hope this doesn't change things..."
+    new "Em mong chuyện này không làm thay đổi mọi thứ..."
+
+    old "(Sounds like she's a nympho... This could be fun.)"
+    new "(Nghe có vẻ cô ấy cuồng dâm... Chuyện này có thể vui đây.)"
+
+    old "(But wait, is she ashamed?)"
+    new "(Nhưng khoan, cô ấy đang xấu hổ sao?)"
+
+    old "Don't worry I get it! We all make mistakes in the heat of passion [cam]. Although I hope you don't think this is a mistake."
+    new "Đừng lo anh hiểu mà! Ai cũng có lúc sai trong cơn say đắm [cam]. Dù anh mong em không nghĩ đây là sai lầm."
+
+    old "So... You liked it?"
+    new "Vậy... Anh thích chứ?"
+
+    old "I loved it!"
+    new "Anh rất thích!"
+
+    old "You fucked up."
+    new "Anh làm hỏng rồi."
+
+    old "Roll back from here or you'll be sent to the main menu."
+    new "Tua lại từ đây hoặc anh sẽ bị đưa về menu chính."
+
+    old "You don't have to be scared to lose control with me."
+    new "Anh không cần sợ mất kiểm soát với em."
+
+    old "We don't know each other as well as we used to but I can feel the bond we used to have is still there."
+    new "Chúng ta không còn hiểu nhau như xưa nhưng em cảm nhận được mối liên kết trước đây vẫn còn đó."
+
+    old "Me too, that might be why this is the first time I lose control with someone."
+    new "Em cũng vậy, đó có lẽ là lý do đây là lần đầu em mất kiểm soát với ai đó."
+
+    old "I'm glad you're back in my life."
+    new "Em mừng vì anh đã trở lại trong đời em."
+
+    old "I'm glad you came back in my life too..."
+    new "Anh cũng mừng vì em đã trở lại trong đời anh..."
+
+    old "And all over me."
+    new "Và khắp người em."
+
+    old "Anytime."
+    new "Bất cứ lúc nào."
+
+    old "I should probably bring you to your friend's place to do your homework."
+    new "Chắc anh nên đưa em đến nhà bạn để làm bài tập."
+
+    old "Oh crap I almost forgot!"
+    new "Ôi không em suýt quên!"
+
+    old "Get ready, we have to go quick."
+    new "Chuẩn bị đi, chúng ta phải đi nhanh."
+
+    old "(This feels magical.)"
+    new "(Cảm giác này thật kỳ diệu.)"
+
+    old "(Star gazing with someone you love really is something special.)"
+    new "(Ngắm sao với người mình yêu thực sự là điều đặc biệt.)"
+
+    old "(Did I just..?)"
+    new "(Mình vừa..?)"
+
+    old "(Well... Of course I love her, she's like a sister to me...)"
+    new "(Ừm... Tất nhiên mình yêu cô ấy, cô ấy như em gái mình...)"
+
+    old "(Is that really all I'm feeling though...)"
+    new "(Nhưng đó có phải là tất cả cảm xúc của mình...)"
+
+    old "(I buried those feelings long ago...)"
+    new "(Mình đã chôn vùi những cảm xúc đó từ lâu...)"
+
+    old "(I hope they aren't turning back up...)"
+    new "(Mình hy vọng chúng không quay trở lại...)"
+
+    old "Are you ok, [p]? You're being awfully quiet."
+    new "Anh ổn không, [p]? Anh im lặng quá đấy."
+
+    old "Oh nothing, just admiring the view."
+    new "Ồ không có gì, chỉ ngắm cảnh thôi."
+
+    old "I'm just thinking about how beautiful the night sky is."
+    new "Anh chỉ đang nghĩ bầu trời đêm đẹp biết bao."
+
+    old "And I'm asking myself which is more beautiful."
+    new "Và anh đang tự hỏi cái nào đẹp hơn."
+
+    old "Which what?"
+    new "Cái nào gì?"
+
+    old "The sky or you."
+    new "Bầu trời hay là em."
+
+    old "Looking at you, I think I've got my answer."
+    new "Nhìn em, anh nghĩ anh đã có câu trả lời."
+
+    old "[p], I have to ask you something."
+    new "[p], em phải hỏi anh một điều."
+
+    old "Go ahead."
+    new "Cứ hỏi đi."
+
+    old "When we were younger, you often gave me gifts and treated me like a princess."
+    new "Khi chúng ta còn nhỏ, anh thường tặng em quà và đối xử với em như công chúa."
+
+    old "Everyone always told me you had a crush on me but I always brushed it off."
+    new "Mọi người luôn nói anh thích em nhưng em luôn gạt đi."
+
+    old "I had a crush on you too, but I never thought you would see me that way..."
+    new "Em cũng thích anh, nhưng em không bao giờ nghĩ anh sẽ nhìn em theo cách đó..."
+
+    old "([e] had a crush on me a long time ago?!)"
+    new "([e] đã thích mình từ lâu sao?!)"
+
+    old "(How did I never realize? I guess her and I both thought the same way about the possibility of there being an \"us\"...)"
+    new "(Sao mình không nhận ra? Chắc cả hai đều nghĩ giống nhau về khả năng có một \"chúng ta\"...)"
+
+    old "Was it true though? Did you really have a crush on me?"
+    new "Nhưng có thật không? Anh thực sự từng thích em chứ?"
+
+    old "I had no idea you had a crush on me back then. I wish you had told me, because I felt the same way."
+    new "Anh không biết em từng thích anh. Ước gì em đã nói, vì anh cũng cảm thấy như vậy."
+
+    old "I'm sorry [e], I didn't."
+    new "Xin lỗi [e], anh không thích."
+
+    old "Oh..."
+    new "Ồ..."
+
+    old "So you did!?"
+    new "Vậy anh có thích!?"
+
+    old "Uhh ya..."
+    new "Uhh ừ..."
+
+    old "Do you..."
+    new "Anh có..."
+
+    old "Do you... still feel that way?"
+    new "Anh có... vẫn còn cảm thấy như vậy không?"
+
+    old "Honestly, I do."
+    new "Thành thật mà nói, có."
+
+    old "I thought I had buried them away a long time ago, but they've kept resurfacing since then."
+    new "Anh tưởng đã chôn vùi chúng từ lâu, nhưng chúng cứ trồi lên kể từ đó."
+
+    old "I've been shoving them back down every time but to no avail..."
+    new "Anh đã cố dìm chúng xuống mỗi lần nhưng vô ích..."
+
+    old "I don't, I buried those feelings away a long time ago because it could never work out, we're practically siblings!"
+    new "Anh không, anh đã chôn vùi những cảm xúc đó từ lâu vì nó không bao giờ thành, chúng ta gần như là anh em!"
+
+    old "Oh... Right..."
+    new "Ồ... Đúng rồi..."
+
+    old "I don't want you to shove them back down [p]..."
+    new "Em không muốn anh dìm chúng xuống [p]..."
+
+    old "I feel the same way."
+    new "Em cũng cảm thấy như vậy."
+
+    old "I've been in denial for so long but I can't keep lying to myself..."
+    new "Em đã phủ nhận quá lâu nhưng em không thể tiếp tục tự dối mình..."
+
+    old "It's time I was finally honest with myself and you..."
+    new "Đã đến lúc em thành thật với bản thân và với anh..."
+
+    old "I love you [p]."
+    new "Em yêu anh [p]."
+
+    old "I love you..."
+    new "Em yêu anh..."
+
+    old "(Is this really happening?)"
+    new "(Điều này đang thực sự xảy ra sao?)"
+
+    old "(I've dreamed of this moment for so long and finally...)"
+    new "(Mình đã mơ về khoảnh khắc này rất lâu và cuối cùng...)"
+
+    old "Me too [e]."
+    new "Anh cũng vậy [e]."
+
+    old "I love you too."
+    new "Anh cũng yêu em."
+
+    old "I should have told you years ago."
+    new "Đáng lẽ em nên nói với anh từ nhiều năm trước."
+
+    old "Everything happens for a reason [p], maybe it would have ruined our relationship back then."
+    new "Mọi chuyện xảy ra đều có lý do [p], có lẽ khi đó nó đã phá hỏng mối quan hệ của chúng ta."
+
+    old "At least now we both know the truth."
+    new "Ít nhất giờ cả hai đều biết sự thật."
+
+    old "(My heart's racing!)"
+    new "(Tim mình đang đập nhanh!)"
+
+    old "(I can't even put into words how it feels, there's nervousness and excitement but there's something more...)"
+    new "(Mình không thể diễn tả thành lời cảm giác này, có hồi hộp và phấn khích nhưng còn gì đó hơn nữa...)"
+
+    old "(Is this what love feels like?)"
+    new "(Đây có phải là cảm giác của tình yêu?)"
+
+    old "(So many emotions are flooding me, I can barely handle it.)"
+    new "(Quá nhiều cảm xúc đang tràn ngập, mình khó mà chịu nổi.)"
+
+    old "Have you ever... had sex before..?"
+    new "Anh đã từng... quan hệ bao giờ chưa..?"
+
+    old "(Fuck, I have no choice, I can't lie to her again after keeping my powers a secret...)"
+    new "(Chết tiệt, mình không còn lựa chọn, không thể nói dối cô ấy lần nữa sau khi giấu sức mạnh...)"
+
+    old "I have..."
+    new "Anh đã từng..."
+
+    old "It's not surprising, honestly, I kind of expected it."
+    new "Không bất ngờ, thành thật mà nói, em cũng đoán vậy."
+
+    old "I just wish we could have been each other's first."
+    new "Em chỉ ước chúng ta có thể là lần đầu của nhau."
+
+    old "(Wait, she wants to have sex with me?)"
+    new "(Khoan, cô ấy muốn quan hệ với mình?)"
+
+    old "I'm sorry [e]."
+    new "Anh xin lỗi [e]."
+
+    old "Don't apologize [p], like I said, everything happens for a reason."
+    new "Đừng xin lỗi [p], như em nói, mọi chuyện xảy ra đều có lý do."
+
+    old "I can't expect you to save yourself for me if I didn't even give you a sign."
+    new "Em không thể mong anh giữ mình cho em nếu em còn không cho anh dấu hiệu."
+
+    old "As long as we can still be together and no one steals you away from me."
+    new "Miễn là chúng ta vẫn có thể ở bên nhau và không ai cướp anh khỏi em."
+
+    old "Besides... You can still be MY first."
+    new "Với lại... Anh vẫn có thể là lần đầu CỦA EM."
+
+    old "I uhh, I haven't."
+    new "Anh ờ, anh chưa từng."
+
+    old "Really?"
+    new "Thật sao?"
+
+    old "Yeah."
+    new "Ừ."
+
+    old "You know..."
+    new "Anh biết không..."
+
+    old "I've always dreamed of us being each other's firsts."
+    new "Em luôn mơ về việc chúng ta là lần đầu của nhau."
+
+    old "I never thought it would happen, but it finally can."
+    new "Em không bao giờ nghĩ nó sẽ xảy ra, nhưng cuối cùng có thể."
+
+    old "Only if you want!"
+    new "Chỉ khi anh muốn!"
+
+    old "I could never say no to you, [e]."
+    new "Anh không bao giờ có thể từ chối em, [e]."
+
+    old "You can..."
+    new "Anh có thể..."
+
+    old "You can keep looking, it's ok."
+    new "Anh có thể tiếp tục nhìn, không sao đâu."
+
+    old "(She wasn't wearing a bra!)"
+    new "(Cô ấy không mặc áo ngực!)"
+
+    old "Do you... like them?"
+    new "Anh có... thích chúng không?"
+
+    old "They aren't the biggest but-"
+    new "Chúng không phải to nhất nhưng-"
+
+    old "I love them [e]!"
+    new "Anh yêu chúng [e]!"
+
+    old "They're beautiful."
+    new "Chúng rất đẹp."
+
+    old "Thank you!"
+    new "Cảm ơn anh!"
+
+    old "*Giggles*"
+    new "*Khúc khích*"
+
+    old "I'm glad I could leave you speechless!"
+    new "Em mừng vì có thể khiến anh không nói nên lời!"
+
+    old "You have no idea how much I've wanted to play with this since I saw it."
+    new "Anh không biết em đã muốn chơi với cái này nhiều thế nào kể từ khi thấy nó đâu."
+
+    old "(This is a side of her I've never seen, I have no complaints though.)"
+    new "(Đây là mặt mình chưa từng thấy ở cô ấy, nhưng mình không phàn nàn gì.)"
+
+    old "I can't hold back anymore, I need you in me."
+    new "Em không thể kìm nữa, em cần anh ở trong em."
+
+    old "I'm ready [e], just be careful, it might hurt at first."
+    new "Anh sẵn sàng rồi [e], chỉ cần nhẹ nhàng, lúc đầu có thể hơi đau."
+
+    old "I'll handle it on my end since it'll only hurt a bit."
+    new "Em sẽ tự lo phần mình vì chỉ đau một chút thôi."
+
+    old "Don't worry about me, let's just enjoy the moment..."
+    new "Đừng lo cho em, hãy tận hưởng khoảnh khắc này..."
+
     old "WARNING: This game is inspired by mythological figures and stories from religions and cultures across the world."
     new "CẢNH BÁO: Trò chơi này lấy cảm hứng từ các nhân vật thần thoại và câu chuyện từ các tôn giáo và nền văn hóa trên khắp thế giới."
 
