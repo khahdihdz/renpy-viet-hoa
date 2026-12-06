@@ -63,56 +63,76 @@ init -100 python:
     config.overlay_screens.append("mod_button")
 
 
+# Nút nổi nhỏ gọn
 screen mod_button():
     zorder 1000
     textbutton "MOD":
         action ToggleScreen("mod_menu")
-        xpos 0.96
+        xpos 0.97
         ypos 0.02
         xanchor 1.0
         yanchor 0.0
+        background "#000000cc"
+        hover_background "#333333ee"
+        xysize (52, 32)
+        text_size 14
 
 
+# Menu chính — bố cục gọn, rõ ràng
 screen mod_menu():
     zorder 2000
     modal True
     frame:
         align (0.5, 0.5)
-        xsize 620
-        ysize 560
+        xsize 680
+        ysize 500
+        background "#0b0b0ff4"
+        padding (14, 12)
         has vbox
         spacing 6
 
+        # Header
         hbox:
-            label "MENU MOD"
-            textbutton "Đóng" action Hide("mod_menu")
+            label "MENU MOD" text_size 20 text_color "#00ffaa"
+            null width 340
+            textbutton "Đóng":
+                action Hide("mod_menu")
+                xalign 1.0
 
+        # Hành động nhanh
         hbox:
-            textbutton "Max tình cảm" action Function(mod_max_love)
-            textbutton "Mở khóa route" action Function(mod_unlock_paths)
+            spacing 6
+            textbutton "MAX TÌNH CẢM" action Function(mod_max_love)
+            textbutton "MỞ KHÓA ROUTE" action Function(mod_unlock_paths)
 
+        # Nội dung cuộn
         viewport:
             scrollbars "vertical"
             mousewheel True
-            xsize 600
-            ysize 430
+            ysize 380
             has vbox
-            spacing 4
+            spacing 8
 
-            label "Điểm tình cảm"
-            for name, label in MOD_LOVE_STATS:
-                hbox:
-                    text label min_width 120
-                    text str(mod_get(name)) min_width 40
-                    textbutton "+1" action Function(mod_add, name, 1)
-                    textbutton "+5" action Function(mod_add, name, 5)
-                    textbutton "MAX" action SetVariable(name, 100)
-                    textbutton "0" action SetVariable(name, 0)
+            label "ĐIỂM TÌNH CẢM" text_size 15 text_color "#ffcc66"
+            grid 2 6:
+                spacing 6
+                for name, label in MOD_LOVE_STATS:
+                    hbox:
+                        spacing 3
+                        text label min_width 82 size 14
+                        text str(mod_get(name)) min_width 26 size 14 color "#ffcc66"
+                        textbutton "+1" action Function(mod_add, name, 1) text_size 12
+                        textbutton "+5" action Function(mod_add, name, 5) text_size 12
+                        textbutton "MAX" action SetVariable(name, 100) text_size 12
+                        textbutton "0" action SetVariable(name, 0) text_size 12
 
-            label "Mở khóa route"
-            for name, label in MOD_PATH_FLAGS:
-                hbox:
-                    text label min_width 120
-                    text str(mod_get(name)) min_width 40
-                    textbutton "BẬT" action SetVariable(name, True)
-                    textbutton "TẮT" action SetVariable(name, False)
+            label "MỞ KHÓA ROUTE" text_size 15 text_color "#ffcc66"
+            grid 2 7:
+                spacing 6
+                for name, label in MOD_PATH_FLAGS:
+                    hbox:
+                        spacing 3
+                        text label min_width 82 size 14
+                        text str(mod_get(name)) min_width 34 size 14
+                        textbutton "BẬT" action SetVariable(name, True) text_size 12
+                        textbutton "TẮT" action SetVariable(name, False) text_size 12
