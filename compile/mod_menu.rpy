@@ -1,8 +1,14 @@
 # ============================================================
-#  mod_menu.rpy — Evermore Mod/Cheat Menu
+#  mod_menu.rpy — Evermore Mod/Cheat Menu (tự chứa, độc lập)
+#  Bản tiếng Việt
+#
+#  File này KHÔNG sửa bất kỳ script gốc nào của game. Nó chỉ đọc/ghi
+#  biến trạng thái qua store của Ren'Py, nên khi game cập nhật phiên
+#  bản mới, chỉ cần chèn lại đúng file này vào assets/x-game/ là xong.
 # ============================================================
 
 init -100 python:
+    # --- Danh sách chỉ số tình cảm: (tên biến, tên hiển thị) ---
     MOD_LOVE_STATS = [
         ("tia_love",     "Tia"),
         ("e_love",       "Emily"),
@@ -16,8 +22,10 @@ init -100 python:
         ("bella_love",   "Bella"),
         ("aurora_love",  "Aurora"),
         ("maddie_love",  "Maddie"),
+        # ("tita_love", "Tita") bị bỏ vì giá trị gốc là chuỗi "Unclear"
     ]
 
+    # --- Cờ mở khóa route: (tên biến, tên hiển thị) ---
     MOD_PATH_FLAGS = [
         ("Emily_path",    "Emily"),
         ("Natalie_path",  "Natalie"),
@@ -38,6 +46,8 @@ init -100 python:
         v = getattr(store, name, default)
         if isinstance(v, bool):
             return "BẬT" if v else "TẮT"
+        if isinstance(v, str):
+            return v
         return v
 
     def mod_set(name, value):
@@ -45,10 +55,10 @@ init -100 python:
         renpy.restart_interaction()
 
     def mod_add(name, delta, cap=100):
-        v = getattr(store, name, 0)
-        if not isinstance(v, (int, float)):
-            v = 0
-        mod_set(name, min(v + delta, cap))
+        cur = getattr(store, name, 0)
+        if not isinstance(cur, (int, float)):
+            cur = 0
+        mod_set(name, min(cur + delta, cap))
 
     def mod_max_love():
         for n, _ in MOD_LOVE_STATS:
@@ -60,115 +70,97 @@ init -100 python:
             setattr(store, n, True)
         renpy.restart_interaction()
 
+    # --- Nút nổi luôn hiển thị trên mọi màn hình ---
     config.overlay_screens.append("mod_button")
 
+    # --- Phím tắt (khi chơi trên máy có bàn phím) ---
+    def _mod_toggle():
+        if renpy.get_screen("mod_menu"):
+            renpy.hide_screen("mod_menu")
+        else:
+            renpy.show_screen("mod_menu")
 
-# Nút nổi nhỏ, tông màu hợp game
+    config.keymap["mod_menu_toggle"] = ["ctrl_M"]
+    config.underlay.append(renpy.Keymap(mod_menu_toggle=[Function(_mod_toggle)]))
+
+
+# Nút nổi (có thể kéo bằng cách giữ vào ô)
 screen mod_button():
     zorder 1000
-    textbutton "MOD":
-        action ToggleScreen("mod_menu")
-        xpos 0.97
+    drag:
+        drag_name "mod_button_drag"
+        drag_handle (0, 0, 96, 44)
+        xpos 0.96
         ypos 0.02
         xanchor 1.0
         yanchor 0.0
-        background "#000000cc"
-        hover_background "#1f2833"
-        xysize (60, 32)
-        text_size 13
-        text_color "#00d1a0"
+        textbutton "⚙ MOD":
+            action ToggleScreen("mod_menu")
+            text_color "#ffffff"
+            background "#000000cc"
+            hover_background "#333333ee"
+            xysize (96, 44)
 
 
-# Menu chính — UI tối, gọn, phân khu rõ
+# Menu cheat chính
 screen mod_menu():
     zorder 2000
     modal True
-
-    add "#000000aa"
-
     frame:
         align (0.5, 0.5)
-        xsize 700
-        ysize 540
-        background "#0d1017"
-        padding (0, 0)
+        xsize 620
+        ysize 560
+        background "#000000ee"
+        style_prefix "mod_menu"
         has vbox
-        spacing 0
+        spacing 6
 
-        # Thanh tiêu đề
-        frame:
-            xfill True
-            background "#161c28"
-            padding (14, 10)
-            hbox:
-                text "MOD MENU" size 20 bold True color "#00d1a0"
-                null width 270
-                textbutton "ĐÓNG":
-                    action Hide("mod_menu")
-                    background "#2a3340"
-                    hover_background "#3a4656"
-                    text_size 13
-                    text_color "#e6edf3"
-
-        # Hành động nhanh
         hbox:
-            xfill True
-            spacing 8
+            label "MOD MENU" xalign 0.0 text_color "#00ffaa"
+            null width 220
+            textbutton "ĐÓNG":
+                action Hide("mod_menu")
+                xalign 1.0
+
+        hbox:
             textbutton "MAX TÌNH CẢM":
                 action Function(mod_max_love)
-                background "#1c2430"
-                hover_background "#2a3340"
-                text_size 14
-                text_color "#e6edf3"
             textbutton "MỞ KHÓA ROUTE":
                 action Function(mod_unlock_paths)
-                background "#1c2430"
-                hover_background "#2a3340"
-                text_size 14
-                text_color "#e6edf3"
 
-        # Nội dung
         viewport:
             scrollbars "vertical"
             mousewheel True
-            xfill True
-            ysize 400
+            xsize 600
+            ysize 430
             has vbox
-            spacing 10
+            spacing 4
 
-            text "ĐIỂM TÌNH CẢM" size 15 bold True color "#00d1a0"
-            grid 2 6:
-                spacing 6
-                for name, label in MOD_LOVE_STATS:
-                    hbox:
-                        spacing 3
-                        text label min_width 82 size 14 color "#e6edf3"
-                        text str(mod_get(name)) min_width 26 size 14 color "#00d1a0"
-                        textbutton "+1":
-                            action Function(mod_add, name, 1)
-                            text_size 12
-                        textbutton "+5":
-                            action Function(mod_add, name, 5)
-                            text_size 12
-                        textbutton "MAX":
-                            action SetVariable(name, 100)
-                            text_size 12
-                        textbutton "0":
-                            action SetVariable(name, 0)
-                            text_size 12
+            label "Điểm tình cảm" text_color "#ffcc66"
+            for name, label in MOD_LOVE_STATS:
+                hbox:
+                    text label:
+                        min_width 120
+                    text str(mod_get(name)):
+                        min_width 40
+                    textbutton "+1":
+                        action Function(mod_add, name, 1)
+                    textbutton "+5":
+                        action Function(mod_add, name, 5)
+                    textbutton "MAX":
+                        action Function(mod_set, name, 100)
+                    textbutton "0":
+                        action Function(mod_set, name, 0)
 
-            null height 2
-            text "MỞ KHÓA ROUTE" size 15 bold True color "#00d1a0"
-            grid 2 7:
-                spacing 6
-                for name, label in MOD_PATH_FLAGS:
-                    hbox:
-                        spacing 3
-                        text label min_width 82 size 14 color "#e6edf3"
-                        text str(mod_get(name)) min_width 34 size 14 color "#00d1a0"
-                        textbutton "BẬT":
-                            action SetVariable(name, True)
-                            text_size 12
-                        textbutton "TẮT":
-                            action SetVariable(name, False)
-                            text_size 12
+            null height 12
+            label "Mở khóa route" text_color "#ffcc66"
+            for name, label in MOD_PATH_FLAGS:
+                hbox:
+                    text label:
+                        min_width 120
+                    text str(mod_get(name)):
+                        min_width 40
+                    textbutton "BẬT":
+                        action Function(mod_set, name, True)
+                    textbutton "TẮT":
+                        action Function(mod_set, name, False)
