@@ -1059,6 +1059,363 @@ translate vietnamese strings:
     old "There's no easy way to say this so I'll just get out with it."
     new "Không có cách nào dễ dàng để nói điều này nên anh sẽ nói thẳng."
 
+    old "Remember that night we had together on your couch?"
+    new "Nhớ đêm chúng ta bên nhau trên ghế sofa của anh không?"
+
+    old "Yeah, it was pretty memorable."
+    new "Ừ, đêm đó khá đáng nhớ."
+
+    old "I took a Plan B pill the next day to play it safe."
+    new "Em đã uống thuốc tránh thai khẩn cấp vào hôm sau để cho an toàn."
+
+    old "I thought everything was fine but I kept doing pregnancy tests just in case."
+    new "Em tưởng mọi thứ ổn nhưng vẫn thử thai liên tục để đề phòng."
+
+    old "Are you saying-"
+    new "Ý em là-"
+
+    old "I'm pregnant [p]."
+    new "Em có thai rồi [p]."
+
+    old "How is this possible? You took a Plan B..."
+    new "Sao có thể? Em đã uống thuốc tránh thai khẩn cấp mà..."
+
+    old "I was asking myself the same question."
+    new "Em cũng tự hỏi mình câu hỏi đó."
+
+    old "Considering who you are though, I don't think the pill was strong enough to prevent fertilization..."
+    new "Nhưng xét đến con người anh, em không nghĩ viên thuốc đủ mạnh để ngăn thụ tinh..."
+
+    old "(I'm having a baby...)"
+    new "(Mình sắp có con...)"
+
+    old "(I know I probably impregnated [tita] as well, but this is different.)"
+    new "(Mình biết có lẽ mình cũng đã làm [tita] có thai, nhưng chuyện này khác.)"
+
+    old "(This is [a], I don't know how I'll explain this to the girls.)"
+    new "(Đây là [a], mình không biết sẽ giải thích với các cô gái thế nào.)"
+
+    old "I want to keep the baby, I don't know how I'd bring myself to abort it... If that's even possible."
+    new "Em muốn giữ đứa bé, em không biết làm sao có thể bỏ nó... Nếu điều đó khả thi."
+
+    old "This is a big decision though, I couldn't take it on my own."
+    new "Nhưng đây là quyết định lớn, em không thể tự mình quyết."
+
+    old "Not without talking to you first, since it's your child too."
+    new "Không thể nếu chưa nói với anh trước, vì đó cũng là con của anh."
+
+    old "What do you think?"
+    new "Anh nghĩ sao?"
+
+    old "We're not ready to be parents [a]..."
+    new "Chúng ta chưa sẵn sàng làm cha mẹ [a]..."
+
+    old "I'm sorry but I just don't think it's a good idea."
+    new "Anh xin lỗi nhưng anh không nghĩ đó là ý hay."
+
+    old "Don't worry I get it..."
+    new "Đừng lo, em hiểu mà..."
+
+    old "I'll talk to [t] or [mari], they probably know a way to get it done."
+    new "Em sẽ nói với [t] hoặc [mari], chắc họ biết cách giải quyết."
+
+    old "You should go, I need some time alone..."
+    new "Anh nên đi đi, em cần ở một mình một lúc..."
+
+    old "Alright, take all the time you need."
+    new "Được rồi, cứ từ từ nhé."
+
+    old "I'm sorry..."
+    new "Em xin lỗi..."
+
+    old "I want you to keep it too."
+    new "Anh cũng muốn em giữ đứa bé."
+
+    old "It's a little stressful to know I have a child on the way, but I know you'll make a great mother."
+    new "Biết mình sắp có con thì hơi căng thẳng, nhưng anh biết em sẽ làm mẹ tuyệt vời."
+
+    old "Thank you, I was a little worried you might be against it."
+    new "Cảm ơn anh, em hơi lo anh sẽ phản đối."
+
+    old "No way!"
+    new "Không đời nào!"
+
+    old "Sure, it might be tough to explain to the girls and it's a big responsibility, but I'm confident we can handle it."
+    new "Chắc chắn là khó giải thích với các cô gái và đó là trách nhiệm lớn, nhưng anh tin chúng ta có thể lo được."
+
+    old "\"We\" huh..."
+    new "\"Chúng ta\" hử..."
+
+    old "Well, I'm not opposed to a relationship with you."
+    new "Ừm, em không phản đối việc quan hệ với anh."
+
+    old "Shared custody sounds like a nightmare."
+    new "Chia sẻ quyền nuôi con nghe như ác mộng."
+
+    old "I should also let you know, I'm not going to lock you down for myself."
+    new "Em cũng nên cho anh biết, em sẽ không trói buộc anh cho riêng mình."
+
+    old "What makes you say that?"
+    new "Sao em lại nói vậy?"
+
+    old "My dude... You're the reincarnation of the God of Creation, how am I, a regular girl, going to keep you for myself."
+    new "Anh ơi... Anh là hóa thân của Thần Sáng Tạo, làm sao em, một cô gái bình thường, có thể giữ anh cho riêng mình."
+
+    old "You have plenty of girls around here willing to do anything for you like [reyna] and [mari]."
+    new "Anh có rất nhiều cô gái quanh đây sẵn sàng làm mọi thứ vì anh như [reyna] và [mari]."
+
+    old "I just want you to make time for me and our child, that's all I ask."
+    new "Em chỉ muốn anh dành thời gian cho em và con chúng ta, đó là tất cả những gì em xin."
+
+    old "Besides, [j] is terrible at keeping secrets."
+    new "Với lại, [j] giữ bí mật tệ lắm."
+
+    old "(Oh shit, she knows!?)"
+    new "(Chết tiệt, cô ấy biết rồi!?)"
+
+    old "I'll definitely make time for you, what kind of man would I be if I didn't take care of the mother of my child."
+    new "Anh chắc chắn sẽ dành thời gian cho em, anh sẽ là loại đàn ông gì nếu không chăm sóc mẹ của con mình."
+
+    old "(I should probably do the same for [tita] now that I think about it... Even if she doesn't seem to want any help.)"
+    new "(Nghĩ lại thì chắc mình cũng nên làm vậy với [tita]... Dù cô ấy có vẻ không muốn được giúp.)"
+
+    old "Good!"
+    new "Tốt!"
+
+    old "I still want us to take it slow though, don't get me wrong."
+    new "Nhưng em vẫn muốn chúng ta từ từ, đừng hiểu lầm nhé."
+
+    old "We could start with a hug though. Maybe next year we could even hold hands."
+    new "Chúng ta có thể bắt đầu bằng một cái ôm. Có thể năm sau sẽ nắm tay."
+
+    old "(How lewd of her.)"
+    new "(Cô ấy dâm quá.)"
+
+    old "Knowing you'll stick by me is reassuring."
+    new "Biết anh sẽ ở bên em khiến em yên tâm."
+
+    old "I don't know the first thing about raising a little God-child."
+    new "Em không biết gì về việc nuôi một đứa trẻ là con của thần."
+
+    old "Me neither, we'll figure it out together."
+    new "Anh cũng vậy, chúng ta sẽ cùng tìm cách."
+
+    old "Let's just take it a day at a time."
+    new "Cứ từng ngày một thôi."
+
+    old "That sounds good to me."
+    new "Nghe ổn với em."
+
+    old "We'll have to think about how we'll explain this to the others."
+    new "Chúng ta sẽ phải nghĩ cách giải thích với mọi người."
+
+    old "For now, let's just keep it between us."
+    new "Còn bây giờ, giữ bí mật giữa hai chúng ta thôi."
+
+    old "Let's just wait for the right time."
+    new "Cứ chờ thời điểm thích hợp."
+
+    old "Sounds good to me."
+    new "Nghe ổn với em."
+
+    old "I'll go back to [t] again, I know you have a lot on your plate."
+    new "Em sẽ về với [t], em biết anh có nhiều việc phải lo."
+
+    old "I'll see you around."
+    new "Hẹn gặp lại anh."
+
+    old "Bye [a], I'll come find you soon so we can go on a proper date."
+    new "Tạm biệt [a], anh sẽ sớm tìm em để đi hẹn hò đàng hoàng."
+
+    old "I'm already looking forward to it!"
+    new "Em đã mong chờ rồi!"
+
+    old "Oh! Be careful during your training!"
+    new "Ồ! Cẩn thận khi tập luyện nhé!"
+
+    old "Don't worry [p], I will be."
+    new "Đừng lo [p], em sẽ cẩn thận."
+
+    old "I..."
+    new "Em..."
+
+    old "I saw dad... He was dead on the bed, exactly like when it actually happened."
+    new "Em thấy bố... Ông ấy chết trên giường, y hệt như chuyện đã thực sự xảy ra."
+
+    old "I saw my dad... He was dead on the bed, exactly like when it actually happened."
+    new "Em thấy bố em... Ông ấy chết trên giường, y hệt như chuyện đã thực sự xảy ra."
+
+    old "He wasn't the only one this time though."
+    new "Nhưng lần này không chỉ có mình ông ấy."
+
+    old "You were there too, lying next to him."
+    new "Anh cũng ở đó, nằm cạnh ông ấy."
+
+    old "I had gotten you killed too."
+    new "Em cũng đã khiến anh bị giết."
+
+    old "Voices started whispering to me, telling me my existence brings suffering to those I love."
+    new "Những giọng nói bắt đầu thì thầm với em, nói rằng sự tồn tại của em mang đau khổ đến cho những người em yêu."
+
+    old "They were telling me I was cursed and to \"end it\"."
+    new "Chúng nói em bị nguyền rủa và bảo em \"kết thúc đi\"."
+
+    old "How do you feel about what they said?"
+    new "Em cảm thấy sao về những gì chúng nói?"
+
+    old "(That's a tough question...)"
+    new "(Đó là câu hỏi khó...)"
+
+    old "I know they're wrong..."
+    new "Em biết chúng sai..."
+
+    old "I can't deny a part of me feels like they're right though."
+    new "Nhưng em không thể phủ nhận một phần trong em cảm thấy chúng đúng."
+
+    old "So many people have died because they were near me."
+    new "Quá nhiều người đã chết vì ở gần em."
+
+    old "It doesn't matter how how much I logically think about it..."
+    new "Dù em có suy nghĩ logic đến mấy cũng không quan trọng..."
+
+    old "If I wasn't there, no one would have been killed."
+    new "Nếu em không ở đó, sẽ không ai bị giết."
+
+    old "So that's how you feel..."
+    new "Vậy đó là cảm giác của em..."
+
+    old "I'm sorry [bella], I didn't want to make you sad, but I also didn't want to lie..."
+    new "Xin lỗi [bella], em không muốn làm chị buồn, nhưng em cũng không muốn nói dối..."
+
+    old "Stop blaming yourself for everything [p], my tears are my own!"
+    new "Đừng tự trách mình về mọi thứ [p], nước mắt của chị là của chị!"
+
+    old "You didn't {i}make{/i} me cry..."
+    new "Em không {i}khiến{/i} chị khóc..."
+
+    old "Just like you didn't kill anybody."
+    new "Cũng như em không giết ai cả."
+
+    old "Mom and Dad knew the risks of what they were doing."
+    new "Bố mẹ đã biết rủi ro của việc họ làm."
+
+    old "Your parents knew the risks of what they were doing."
+    new "Bố mẹ em đã biết rủi ro của việc họ làm."
+
+    old "I love them, but if anyone is at fault it's them."
+    new "Chị yêu họ, nhưng nếu ai có lỗi thì là họ."
+
+    old "People's actions and reactions are their own."
+    new "Hành động và phản ứng của mọi người là của riêng họ."
+
+    old "You can't take responsibility for everything that happens."
+    new "Em không thể chịu trách nhiệm cho mọi chuyện xảy ra."
+
+    old "Try to see the good you bring to other people's lives."
+    new "Hãy nhìn vào điều tốt em mang đến cho cuộc sống của người khác."
+
+    old "Reuniting with you has made me happier than I've been since your birth."
+    new "Được đoàn tụ với em đã khiến chị hạnh phúc hơn bất kỳ lúc nào kể từ khi em sinh ra."
+
+    old "I'd walk through hell and back if it meant I could have you in my life... And if I did, it'd be my own choice."
+    new "Chị sẽ đi qua địa ngục và trở về nếu điều đó có nghĩa là có em trong đời... Và nếu chị làm vậy, đó là lựa chọn của chính chị."
+
+    old "From what I've gathered by talking to your new family, I know they would each make that choice as well."
+    new "Từ những gì chị nghe được khi nói chuyện với gia đình mới của em, chị biết họ cũng sẽ chọn như vậy."
+
+    old "They could have returned to Walton and refused training, yet, they're still here."
+    new "Họ đã có thể trở về Walton và từ chối tập luyện, nhưng họ vẫn ở đây."
+
+    old "They wouldn't have to learn to fight to begin with, if I wasn't here."
+    new "Họ đã không phải học chiến đấu ngay từ đầu, nếu em không ở đây."
+
+    old "You're right."
+    new "Em nói đúng."
+
+    old "I am?"
+    new "Em đúng á?"
+
+    old "Yes, they wouldn't have to learn to fight if they cut you out of their life."
+    new "Đúng vậy, họ sẽ không phải học chiến đấu nếu họ cắt em ra khỏi cuộc sống của họ."
+
+    old "[n] could have avoided adopting you, after reading your family history."
+    new "[n] đã có thể tránh nhận nuôi em, sau khi đọc lịch sử gia đình em."
+
+    old "But she adopted you anyways, and they're sticking by you now for a reason."
+    new "Nhưng cô ấy vẫn nhận nuôi em, và giờ họ ở bên em là có lý do."
+
+    old "You're somebody worth fighting for."
+    new "Em là người đáng để chiến đấu vì."
+
+    old "You're valuable to them, and they're ready to risk everything to keep you by their side."
+    new "Em quý giá với họ, và họ sẵn sàng liều mọi thứ để giữ em bên cạnh."
+
+    old "I never thought about it that way..."
+    new "Em chưa bao giờ nghĩ theo cách đó..."
+
+    old "That's... Well it's nice to hear.."
+    new "Điều đó... Ừm thật tốt khi nghe..."
+
+    old "Thank you [bella]."
+    new "Cảm ơn [bella]."
+
+    old "I'm still worried, but your words took a big weight off my chest."
+    new "Em vẫn lo, nhưng lời chị nói đã trút bỏ gánh nặng lớn khỏi lòng em."
+
+    old "If you just paid more attention to those around you, you'd see it clearly."
+    new "Nếu em để ý hơn đến những người xung quanh, em sẽ thấy rõ điều đó."
+
+    old "Their words, but more importantly, their actions will show you how they really feel."
+    new "Lời nói của họ, và quan trọng hơn, hành động của họ sẽ cho em thấy họ thực sự cảm thấy thế nào."
+
+    old "When we told the girls everything, didn't you notice what [n]'s immediate reaction was?"
+    new "Khi chúng ta nói mọi chuyện với các cô gái, em có để ý phản ứng ngay lập tức của [n] là gì không?"
+
+    old "She uh..."
+    new "Cô ấy thì..."
+
+    old "She wanted to know how she could help protect you."
+    new "Cô ấy muốn biết làm sao để bảo vệ em."
+
+    old "I looked around, and not one of them looked ready to run away."
+    new "Chị nhìn quanh, và không ai trong số họ có vẻ sẵn sàng bỏ chạy."
+
+    old "I'm lucky she adopted me."
+    new "Em may mắn vì cô ấy nhận nuôi em."
+
+    old "I would be much worse off without the girls by my side. That's something I know for sure..."
+    new "Em sẽ tệ hơn nhiều nếu không có các cô gái bên cạnh. Đó là điều em chắc chắn..."
+
+    old "I'm glad I got to reunite with you too. I don't understand it, but something about you reassures me..."
+    new "Chị cũng mừng vì được đoàn tụ với em. Chị không hiểu nó, nhưng điều gì đó ở em khiến chị yên tâm..."
+
+    old "*Hugs tighter*"
+    new "*Ôm chặt hơn*"
+
+    old "Woah, careful I'm gonna fall!"
+    new "Woah, cẩn thận em sắp ngã rồi!"
+
+    old "I'm glad I could help."
+    new "Chị mừng vì có thể giúp."
+
+    old "It's almost noon, you should go see them for yourself."
+    new "Sắp trưa rồi, em nên đi gặp họ đi."
+
+    old "Besides, [cam] should be back soon and I'm pretty sure she'll be keeping you for herself for a while."
+    new "Với lại, [cam] sẽ sớm về và chị khá chắc cô ấy sẽ giữ em cho riêng mình một lúc."
+
+    old "*Giggling*"
+    new "*Khúc khích*"
+
+    old "Sorry, I didn't mean to knock you over hahaha."
+    new "Xin lỗi, chị không cố ý làm em ngã hahaha."
+
+    old "Never apologize for hugging me!"
+    new "Đừng bao giờ xin lỗi vì đã ôm em!"
+
+    old "Get in here!"
+    new "Vào đây!"
+
     old "WARNING: This game is inspired by mythological figures and stories from religions and cultures across the world."
     new "CẢNH BÁO: Trò chơi này lấy cảm hứng từ các nhân vật thần thoại và câu chuyện từ các tôn giáo và nền văn hóa trên khắp thế giới."
 
